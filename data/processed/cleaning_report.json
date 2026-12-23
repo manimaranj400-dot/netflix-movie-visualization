@@ -1,0 +1,42 @@
+{
+  "raw_file": "netflix_titles_raw.csv",
+  "cleaned_file": "netflix_titles_cleaned.csv",
+  "initial_rows": 3050,
+  "initial_cols": 15,
+  "final_rows": 3000,
+  "final_cols": 27,
+  "exact_duplicates_found": 50,
+  "duplicates_removed": 50,
+  "initial_missing_by_column": {
+    "director": 668,
+    "cast": 242,
+    "country": 276,
+    "date_added": 49,
+    "rating": 36,
+    "duration": 30,
+    "imdb_score": 106,
+    "popularity_score": 78
+  },
+  "initial_total_missing_cells": 1485,
+  "final_total_missing_cells": 0,
+  "whitespace_cells_trimmed": 105,
+  "type_casing_normalized": 25,
+  "misplaced_ratings_repaired": 6,
+  "outlier_release_years_fixed": 4,
+  "dates_imputed": 45,
+  "has_engagement_columns": true,
+  "engineered_columns": [
+    "duration_num",
+    "duration_unit",
+    "year_added",
+    "month_added",
+    "month_name",
+    "primary_country",
+    "primary_genre",
+    "genre_count",
+    "rating_group",
+    "decade",
+    "content_age",
+    "is_hit"
+  ]
+}
