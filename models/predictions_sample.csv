@@ -1,0 +1,601 @@
+show_id,title,type,primary_genre,primary_country,release_year,rating,duration,votes,popularity_score,actual_imdb,pred_ridge,pred_gbdt,actual_hit,pred_hit_prob,pred_hit_label
+s195,Last Crown,Movie,Documentaries,United States,2011,TV-MA,67 min,2396,63.1,5.4,6.5,6.35,0,0.193,0
+s2418,Silver Truth: Series,TV Show,Docuseries,United States,2019,TV-G,3 Seasons,8583,59.9,6.1,6.63,6.88,0,0.325,0
+s1069,Sacred Academy,TV Show,International TV Shows,Mexico,2008,TV-MA,1 Season,2250,95.6,7.6,7.45,7.29,1,0.76,1
+s164,Paper Orbit,Movie,Crime Movies,Turkey,2019,TV-PG,71 min,3807,67.7,6.5,6.26,6.44,0,0.152,0
+s2455,The Chronicle Sessions,TV Show,Science & Nature TV,Thailand,1985,TV-MA,2 Seasons,2199,68.0,7.1,6.95,6.76,1,0.481,0
+s2202,Dark Code: Series,TV Show,Science & Nature TV,India,2016,TV-Y,1 Season,613,80.0,6.0,6.86,6.79,0,0.439,0
+s1756,Echo of Wandering Skies,Movie,Thrillers,India,2022,TV-14,51 min,371,59.2,6.7,6.0,6.09,0,0.078,0
+s418,Lost Memory,Movie,Comedies,United States,2015,TV-MA,130 min,4641,65.3,6.9,6.52,6.58,0,0.182,0
+s726,Horizon of Secret Skies,Movie,Action & Adventure,India,1980,TV-MA,121 min,4481,59.4,6.3,6.44,6.33,0,0.213,0
+s1549,Wild Signal,Movie,Music & Musicals,France,2023,PG-13,102 min,861,66.9,5.7,6.28,6.31,0,0.09,0
+s2105,Island of Secret Skies,Movie,Action & Adventure,Turkey,2017,PG-13,91 min,2011,69.3,6.1,6.44,6.45,0,0.156,0
+s1990,The Shadow Chronicle,Movie,Children & Family Movies,Italy,2020,TV-MA,69 min,1276,74.9,6.5,6.44,6.66,0,0.176,0
+s1903,Shadow Journey,Movie,Sports Movies,United States,2020,TV-MA,81 min,2138,62.4,5.5,6.28,6.27,0,0.117,0
+s646,Digital Line,TV Show,Crime TV Shows,United States,2019,TV-14,1 Season,9141,88.1,7.3,7.3,7.31,1,0.697,1
+s1842,The Silent Letter,Movie,Sci-Fi & Fantasy,Italy,2021,PG-13,88 min,1242,74.7,6.7,6.49,6.61,0,0.181,0
+s2208,Forgotten Spectrum: Series,TV Show,Crime TV Shows,United States,2025,TV-MA,2 Seasons,2365,66.8,7.0,6.68,6.67,1,0.317,0
+s2732,Shadow of Wandering Skies,Movie,Sci-Fi & Fantasy,South Korea,2024,TV-14,124 min,552,60.2,6.2,6.27,6.18,0,0.121,0
+s1250,Shattered Season: Series,TV Show,Docuseries,Canada,1986,TV-MA,1 Season,1336,73.9,6.3,6.84,6.92,0,0.47,0
+s497,Forgotten Letter,Movie,Sports Movies,India,2020,TV-14,92 min,5016,56.6,6.5,6.16,6.01,0,0.118,0
+s2959,Parallel Voyage,Movie,Comedies,Unknown,2018,PG-13,90 min,5619,61.3,6.4,6.26,6.34,0,0.116,0
+s1348,Paper Horizon,Movie,Sports Movies,India,2014,TV-MA,140 min,14179,74.4,7.1,6.93,6.89,1,0.412,0
+s387,The Endless Signal,Movie,Dramas,Spain,2019,PG-13,143 min,5117,69.0,6.6,6.61,6.56,0,0.209,0
+s871,Parallel Canvas,Movie,Thrillers,India,2020,PG,95 min,2423,78.0,7.5,6.62,6.67,1,0.298,0
+s115,The Signal Network,TV Show,Anime Series,United States,2014,TV-14,1 Season,1660,74.5,7.6,6.89,6.96,1,0.415,0
+s2826,Midnight Labyrinth: Series,TV Show,Kids' TV,Unknown,2023,TV-MA,1 Season,4550,65.8,6.5,6.67,6.72,0,0.305,0
+s527,Endless Diaries,TV Show,Romantic TV Shows,United States,2019,TV-14,1 Season,2333,50.0,6.0,6.22,6.31,0,0.115,0
+s1998,The Summit Stories,TV Show,Science & Nature TV,Turkey,2016,TV-14,1 Season,2518,72.9,7.4,6.91,6.83,1,0.412,0
+s189,Beyond the Compass,Movie,Action & Adventure,Brazil,2024,PG-13,87 min,5223,60.8,6.5,6.16,6.26,0,0.097,0
+s825,Shadow of Hollow Skies,Movie,Dramas,Unknown,2018,G,136 min,317,49.3,4.9,5.92,5.98,0,0.043,0
+s1229,The Paper Storm,Movie,Children & Family Movies,Unknown,2020,TV-MA,98 min,2238,69.2,6.8,6.39,6.46,0,0.147,0
+s1754,Forgotten Pulse,Movie,Thrillers,Nigeria,2001,PG-13,84 min,1181,52.6,5.6,5.95,6.05,0,0.054,0
+s1585,Dark Summit,Movie,Comedies,Nigeria,2009,R,76 min,1770,64.9,6.6,6.36,6.48,0,0.16,0
+s359,Sacred Voyage: Series,TV Show,Science & Nature TV,United States,2011,TV-14,1 Season,3973,69.5,7.5,6.81,6.88,1,0.384,0
+s1879,Horizon of Forgotten Skies,Movie,Romantic Movies,United States,2009,TV-Y7,94 min,8501,74.6,6.2,6.53,6.73,0,0.299,0
+s1201,Parallel Canvas: Series,TV Show,TV Comedies,United States,2021,TV-MA,1 Season,690,53.3,5.3,6.2,6.14,0,0.11,0
+s1710,Brave Spectrum,Movie,Sci-Fi & Fantasy,United Kingdom,1996,TV-MA,80 min,3036,63.1,7.2,6.45,6.33,1,0.215,0
+s1380,Autumn Echo,Movie,Dramas,Brazil,2018,TV-14,81 min,2013,63.6,6.2,6.41,6.25,0,0.179,0
+s86,Beyond the Nightfall,Movie,International Movies,United States,2024,R,110 min,3494,75.9,6.5,6.74,6.72,0,0.316,0
+s1300,Canvas of Neon Skies,Movie,Children & Family Movies,United Kingdom,2020,TV-14,84 min,10258,84.3,6.8,6.9,6.98,0,0.444,0
+s1941,The Golden Legacy,Movie,Documentaries,Unknown,2019,R,84 min,5669,74.3,5.8,6.86,6.84,0,0.366,0
+s160,The Pulse Project,TV Show,Reality TV,Nigeria,2017,TV-14,1 Season,6969,59.3,5.9,6.59,6.6,0,0.277,0
+s889,Digital Pulse: Series,TV Show,International TV Shows,India,2017,TV-MA,3 Seasons,17697,87.6,7.1,7.62,7.73,1,0.853,1
+s2422,Shadow Crown: Series,TV Show,Kids' TV,United States,2018,TV-14,4 Seasons,16674,68.4,7.3,7.11,7.11,1,0.61,1
+s2044,The Urban Chronicle,Movie,Children & Family Movies,Nigeria,2003,TV-PG,79 min,2041,66.4,6.3,6.24,6.41,0,0.13,0
+s990,Echo of Quiet Skies,Movie,Children & Family Movies,Brazil,2011,PG-13,130 min,3683,64.1,6.5,6.34,6.3,0,0.101,0
+s1033,Forgotten Journey,Movie,Crime Movies,Unknown,2020,R,104 min,6627,63.9,6.8,6.41,6.37,0,0.174,0
+s2967,Hollow Letter: Series,TV Show,Anime Series,Italy,2016,TV-Y7,1 Season,5668,74.0,6.4,6.86,7.05,0,0.484,0
+s2433,Eternal Journey,Movie,Stand-Up Comedy,United Kingdom,2018,R,77 min,3164,59.7,6.3,6.29,6.28,0,0.107,0
+s1009,The Endless Pulse,Movie,Children & Family Movies,United States,2018,PG-13,66 min,3544,57.3,6.3,5.95,6.26,0,0.057,0
+s1435,The Fading Truth,Movie,Stand-Up Comedy,India,2013,PG-13,51 min,2817,65.4,5.9,6.3,6.47,0,0.113,0
+s1323,Voyage of Shadow Skies,Movie,Stand-Up Comedy,United States,2006,TV-PG,42 min,2227,59.4,6.2,6.01,6.31,0,0.075,0
+s1735,Echoing Bridge: Series,TV Show,Science & Nature TV,United Kingdom,2025,TV-14,6 Seasons,9998,100.0,7.8,8.2,7.67,1,0.959,1
+s1597,The Last Shadow,Movie,Thrillers,Italy,1987,TV-14,133 min,1021,75.5,7.5,6.81,6.69,1,0.31,0
+s1898,Wandering Voyage,Movie,Action & Adventure,India,2019,TV-MA,100 min,5531,71.7,6.4,6.66,6.68,0,0.316,0
+s802,The Coastal Threshold,Movie,Action & Adventure,Italy,2020,TV-MA,75 min,1005,68.6,7.6,6.37,6.39,1,0.151,0
+s621,Endless Pulse,Movie,Horror Movies,United States,2015,TV-PG,114 min,2151,60.7,6.0,6.14,6.19,0,0.1,0
+s902,Season of Hollow Skies,Movie,Action & Adventure,United States,2022,TV-MA,70 min,5485,70.8,6.1,6.48,6.57,0,0.228,0
+s2485,Distant Code,Movie,Thrillers,Italy,2016,TV-14,105 min,3444,69.6,6.4,6.57,6.64,0,0.229,0
+s2729,The Silent Forest,Movie,Sports Movies,United States,2015,TV-MA,143 min,1768,64.2,6.5,6.47,6.31,0,0.139,0
+s1878,Pulse of Wandering Skies,Movie,Romantic Movies,United States,2020,TV-MA,69 min,902,48.0,5.4,5.74,5.96,0,0.039,0
+s2138,River of Distant Skies,Movie,Romantic Movies,Germany,2013,TV-MA,108 min,3540,66.1,6.7,6.53,6.57,0,0.203,0
+s795,The Paper Compass,Movie,Sports Movies,India,2009,PG,133 min,2313,79.9,6.3,6.79,6.71,0,0.341,0
+s2991,Silent Labyrinth,Movie,Comedies,United States,2015,TV-PG,125 min,1719,56.6,5.9,6.11,6.06,0,0.078,0
+s2814,Echoing Journey: Series,TV Show,Science & Nature TV,France,1977,TV-14,1 Season,5053,67.8,7.3,6.93,6.81,1,0.429,0
+s606,Velvet Voyage: Series,TV Show,Science & Nature TV,United States,2009,TV-MA,5 Seasons,5119,75.3,6.5,7.37,7.36,0,0.736,1
+s2581,Hidden Season: Series,TV Show,Docuseries,Spain,2023,TV-MA,1 Season,7347,61.7,7.0,6.52,6.54,1,0.255,0
+s2001,The Eternal Threshold,Movie,Comedies,United States,1996,TV-PG,119 min,1594,77.3,7.2,6.62,6.68,1,0.274,0
+s1557,The River Network,TV Show,Science & Nature TV,United Kingdom,2019,TV-MA,3 Seasons,8190,87.6,7.2,7.59,7.69,1,0.823,1
+s156,Bright Letter,Movie,Stand-Up Comedy,Thailand,2016,TV-14,77 min,3577,65.1,6.9,6.39,6.52,0,0.131,0
+s991,Garden of Brave Skies,Movie,International Movies,United Kingdom,2013,TV-MA,117 min,1971,64.9,6.3,6.64,6.51,0,0.241,0
+s272,Storm of Hollow Skies,Movie,Music & Musicals,United States,2014,R,97 min,872,66.9,6.1,6.43,6.4,0,0.145,0
+s2848,Secret Shadow,Movie,Sci-Fi & Fantasy,Spain,2020,TV-14,102 min,706,78.4,6.7,6.59,6.56,0,0.224,0
+s2818,Secret Academy,TV Show,TV Action & Adventure,South Korea,1984,TV-MA,1 Season,4501,72.9,6.5,7.09,6.9,0,0.625,1
+s2352,Rising Archive: Series,TV Show,Anime Series,Australia,2023,TV-MA,1 Season,4229,84.9,7.0,7.18,7.32,1,0.603,1
+s184,Broken Threshold: Series,TV Show,Romantic TV Shows,United States,2014,TV-MA,1 Season,2647,65.3,7.0,6.65,6.76,1,0.289,0
+s479,Paper Shadow,Movie,Dramas,United States,2025,TV-MA,97 min,1644,64.5,5.7,6.35,6.21,0,0.149,0
+s1449,Quiet Journey,Movie,Music & Musicals,South Korea,2024,R,95 min,9499,62.4,6.7,6.48,6.34,0,0.253,0
+s715,Chronicle of Wild Skies,Movie,Stand-Up Comedy,United States,1980,R,63 min,11245,75.9,7.6,6.79,6.86,1,0.344,0
+s578,Quiet Signal: Series,TV Show,International TV Shows,Canada,2022,TV-14,1 Season,341,69.4,6.9,6.55,6.63,0,0.234,0
+s2613,Quiet Spectrum: Series,TV Show,Science & Nature TV,Italy,2019,TV-MA,10 Seasons,2165,63.1,7.8,7.4,6.81,1,0.776,1
+s125,Beyond the Garden,Movie,Horror Movies,United States,2020,R,114 min,3648,61.0,6.5,6.32,6.36,0,0.132,0
+s60,Threshold of Bright Skies,Movie,Music & Musicals,United States,2016,TV-14,149 min,2028,67.1,6.6,6.59,6.48,0,0.173,0
+s376,Truth of Lost Skies,Movie,Thrillers,South Korea,2019,TV-PG,133 min,4310,57.7,6.6,6.33,6.42,0,0.159,0
+s2103,The Silver Summit,Movie,Dramas,United States,2019,R,75 min,8604,92.8,6.6,7.25,7.05,0,0.667,1
+s1579,The Rising Echo,Movie,Romantic Movies,Germany,2017,TV-MA,64 min,4436,69.3,7.1,6.44,6.55,1,0.213,0
+s2047,The Horizon Network,TV Show,TV Thrillers,Australia,2017,TV-MA,2 Seasons,5437,61.6,6.0,6.73,6.63,0,0.338,0
+s483,Autumn Code: Series,TV Show,Anime Series,United States,2022,TV-MA,2 Seasons,4028,64.1,6.9,6.67,6.52,0,0.309,0
+s709,The Letter Diaries,TV Show,Kids' TV,Germany,2019,TV-PG,1 Season,12524,83.7,7.2,7.16,7.44,1,0.637,1
+s1234,The Compass House,TV Show,TV Comedies,India,2012,TV-Y7,1 Season,2078,65.3,6.1,6.63,6.71,0,0.342,0
+s577,Broken Forest,Movie,Documentaries,United States,1984,R,87 min,5410,86.5,7.5,7.3,7.21,1,0.663,1
+s2626,Rising Promise,Movie,Music & Musicals,Spain,2017,PG,118 min,5521,64.7,6.3,6.34,6.38,0,0.155,0
+s2611,Lost Files,TV Show,Reality TV,Canada,2025,TV-MA,6 Seasons,750,69.1,6.9,7.01,6.84,0,0.559,1
+s904,The Orbit Academy,TV Show,TV Comedies,Unknown,2018,TV-14,2 Seasons,8262,93.6,7.7,7.59,7.39,1,0.833,1
+s598,Forest of Neon Skies,Movie,Music & Musicals,United States,2019,R,123 min,3255,67.6,5.8,6.55,6.51,0,0.19,0
+s1577,Autumn Stories,TV Show,TV Thrillers,Unknown,1982,TV-14,1 Season,2176,72.1,7.1,6.92,6.83,1,0.465,0
+s2980,The Echo Chronicles,TV Show,TV Action & Adventure,United States,2019,TV-14,4 Seasons,3883,77.8,6.8,7.21,7.22,0,0.668,1
+s833,Sacred Street,Movie,International Movies,India,2024,TV-MA,110 min,10098,87.0,7.6,7.23,7.18,1,0.634,1
+s1550,The Coastal Horizon,Movie,Sci-Fi & Fantasy,Unknown,2020,PG-13,74 min,248,65.7,5.8,6.13,6.37,0,0.072,0
+s2678,The Silent Bridge,Movie,Thrillers,United States,2021,R,120 min,12170,82.3,6.7,6.96,7.13,0,0.463,0
+s645,Endless Code,Movie,Romantic Movies,United States,2002,TV-MA,81 min,4328,71.0,6.6,6.58,6.67,0,0.265,0
+s585,Echo of Hollow Skies,Movie,Children & Family Movies,Japan,2019,TV-MA,85 min,3311,63.2,6.3,6.33,6.28,0,0.124,0
+s651,Bright Nightfall,Movie,International Movies,Spain,2025,TV-MA,80 min,16158,70.1,6.8,6.55,6.61,0,0.293,0
+s2095,Hollow Labyrinth,Movie,Comedies,United States,2016,TV-14,82 min,3315,64.3,6.6,6.35,6.33,0,0.16,0
+s1083,The Bridge Academy,TV Show,Reality TV,Canada,1985,TV-MA,10 Seasons,3494,60.5,6.5,7.45,6.91,0,0.836,1
+s1721,Rising Horizon,Movie,Thrillers,United States,2017,TV-MA,106 min,1743,67.8,6.5,6.45,6.5,0,0.167,0
+s566,Chronicle of Midnight Skies,Movie,Documentaries,Turkey,2018,R,87 min,2774,70.3,6.7,6.73,6.61,0,0.274,0
+s1718,The Memory Project,TV Show,TV Dramas,United States,2019,TV-14,1 Season,4447,47.7,6.3,6.19,6.36,0,0.127,0
+s1570,Sacred Storm,Movie,Crime Movies,United States,2017,TV-MA,98 min,3274,61.7,5.8,6.28,6.33,0,0.13,0
+s1051,Eternal Nightfall,Movie,Action & Adventure,United States,2014,TV-PG,115 min,2603,50.5,6.2,5.93,6.09,0,0.063,0
+s2210,The Dream House,TV Show,International TV Shows,United Kingdom,2024,TV-MA,1 Season,34956,75.4,8.0,7.18,7.11,1,0.66,1
+s2911,The Orbit Line,TV Show,Docuseries,India,2017,TV-PG,1 Season,1879,69.3,7.9,6.69,6.71,1,0.335,0
+s400,Bright Season,Movie,International Movies,Brazil,2024,TV-14,122 min,2672,74.6,6.0,6.72,6.68,0,0.295,0
+s2642,Crimson Melody: Series,TV Show,Reality TV,United States,1994,TV-14,1 Season,7329,57.0,6.4,6.58,6.63,0,0.293,0
+s888,Distant Memory,Movie,Thrillers,South Korea,2020,TV-MA,100 min,1906,70.7,6.9,6.63,6.56,0,0.293,0
+s38,Crimson Tales,TV Show,TV Thrillers,India,2020,TV-G,1 Season,6418,72.8,7.0,6.82,6.81,1,0.443,0
+s1828,The Wandering Signal,Movie,Stand-Up Comedy,United States,2020,TV-PG,65 min,10299,53.5,6.3,5.94,6.03,0,0.066,0
+s1757,The Parallel Letter,Movie,Horror Movies,United States,2012,PG-13,104 min,406,53.7,6.2,5.95,5.97,0,0.041,0
+s2461,Digital Orbit: Series,TV Show,Romantic TV Shows,United States,2016,TV-14,7 Seasons,5467,70.1,7.4,7.39,7.17,1,0.763,1
+s2237,Electric Voyage,Movie,Sci-Fi & Fantasy,United States,2008,PG-13,101 min,6210,65.9,6.5,6.41,6.6,0,0.161,0
+s138,Beyond the Shadow,Movie,Stand-Up Comedy,Germany,2023,TV-MA,66 min,1444,55.9,6.0,5.98,5.96,0,0.05,0
+s617,Glass Orbit: Series,TV Show,Anime Series,United States,2023,TV-MA,1 Season,5559,86.2,6.7,7.2,7.33,0,0.631,1
+s1746,The Crown Tapes,TV Show,Romantic TV Shows,Spain,2024,TV-14,2 Seasons,6620,90.8,7.0,7.37,7.31,1,0.728,1
+s1016,Street of Velvet Skies,Movie,Documentaries,India,2015,R,71 min,8687,48.9,6.2,6.25,6.16,0,0.134,0
+s2275,Threshold of Crimson Skies,Movie,Horror Movies,France,2018,G,67 min,401,66.0,6.7,6.11,6.28,0,0.08,0
+s2314,Golden Labyrinth: Series,TV Show,TV Comedies,France,2023,TV-MA,1 Season,2357,84.0,7.1,7.13,7.27,1,0.532,1
+s1737,Threshold of Coastal Skies,Movie,Dramas,United States,2014,TV-MA,62 min,2323,43.7,5.1,5.86,6.07,0,0.054,0
+s2545,Last Street: Series,TV Show,Crime TV Shows,United States,2022,TV-MA,1 Season,5929,72.1,6.4,6.8,6.83,0,0.403,0
+s528,Velvet Voyage,Movie,Sci-Fi & Fantasy,United Kingdom,2007,TV-MA,102 min,9843,72.6,6.8,6.8,6.71,0,0.374,0
+s352,The Velvet Chronicle,Movie,Thrillers,United States,2019,TV-MA,93 min,1767,65.0,5.4,6.34,6.47,0,0.145,0
+s1199,The Silent Archive,Movie,Action & Adventure,United States,2018,TV-14,74 min,16499,76.6,6.8,6.76,6.83,0,0.386,0
+s1516,Autumn Voyage,Movie,Romantic Movies,United States,2007,R,79 min,5587,57.8,5.6,6.27,6.37,0,0.141,0
+s206,The Digital Dream,Movie,Music & Musicals,United Kingdom,2018,TV-PG,104 min,3197,56.6,7.2,6.16,6.08,1,0.113,0
+s1180,Signal of Urban Skies,Movie,Sports Movies,United States,2013,TV-PG,79 min,11817,63.7,5.6,6.32,6.38,0,0.176,0
+s1595,Melody of Eternal Skies,Movie,Stand-Up Comedy,Australia,2021,PG,79 min,4802,82.5,7.4,6.72,7.03,1,0.28,0
+s560,Hollow Academy,TV Show,TV Action & Adventure,United States,2021,TV-PG,2 Seasons,1314,77.4,6.6,6.87,6.87,0,0.429,0
+s1532,The Neon Shadow,Movie,Stand-Up Comedy,South Korea,2021,PG-13,76 min,1872,69.1,5.4,6.45,6.42,0,0.139,0
+s571,Legacy of Eternal Skies,Movie,Action & Adventure,South Korea,2016,PG,104 min,6871,67.6,6.6,6.56,6.62,0,0.278,0
+s212,Garden of Bright Skies,Movie,Children & Family Movies,Germany,1992,TV-PG,52 min,1012,64.9,6.0,6.1,6.33,0,0.108,0
+s1953,The Rising Archive,Movie,Crime Movies,Unknown,2012,TV-MA,113 min,3624,51.3,5.6,6.14,6.15,0,0.084,0
+s2876,Eternal Crown,Movie,Horror Movies,Spain,2024,TV-PG,83 min,1306,62.4,5.3,6.0,6.16,0,0.085,0
+s2052,The Velvet Shadow,Movie,International Movies,India,2022,TV-MA,121 min,2136,64.8,6.6,6.5,6.42,0,0.189,0
+s2595,Secret Island,Movie,Sci-Fi & Fantasy,India,2018,R,122 min,1572,69.3,6.2,6.6,6.48,0,0.223,0
+s2733,Frozen Summit: Series,TV Show,Science & Nature TV,United Kingdom,2024,TV-PG,1 Season,2086,63.6,6.8,6.49,6.42,0,0.245,0
+s1729,Distant Diaries,TV Show,International TV Shows,South Korea,2021,TV-PG,2 Seasons,8530,89.3,7.5,7.47,7.36,1,0.823,1
+s1943,Secret Spectrum: Series,TV Show,Romantic TV Shows,United States,2016,TV-14,1 Season,596,60.9,6.2,6.46,6.43,0,0.18,0
+s1617,The Paper Legacy,Movie,Children & Family Movies,South Korea,2017,R,112 min,1090,84.5,6.9,6.95,6.98,0,0.412,0
+s1120,Glass Street,Movie,Crime Movies,Japan,2020,G,93 min,576,55.0,5.4,5.96,5.94,0,0.049,0
+s1382,Archive of Golden Skies,Movie,Comedies,United States,2017,G,57 min,2171,53.3,6.1,5.85,6.02,0,0.058,0
+s2487,Harbor of Quiet Skies,Movie,Documentaries,India,2010,TV-MA,113 min,2084,60.6,6.8,6.61,6.38,0,0.203,0
+s346,Pulse of Hollow Skies,Movie,Romantic Movies,United Kingdom,1977,R,99 min,6920,53.1,5.7,6.31,6.17,0,0.182,0
+s1951,The Hidden Pulse,Movie,Action & Adventure,Australia,2020,TV-14,109 min,3073,74.0,6.1,6.65,6.67,0,0.253,0
+s788,Dark Summit: Series,TV Show,Docuseries,Nigeria,2015,TV-Y,2 Seasons,6366,72.9,6.8,6.96,6.89,0,0.499,0
+s146,Glass Diaries,TV Show,TV Dramas,India,2018,TV-MA,2 Seasons,32770,64.8,7.8,6.96,6.86,1,0.553,1
+s2799,Mirror of Autumn Skies,Movie,Music & Musicals,United States,2022,TV-MA,111 min,16953,66.9,5.9,6.54,6.54,0,0.253,0
+s489,The Forest Tales,TV Show,Anime Series,India,2020,TV-G,2 Seasons,13637,90.1,7.5,7.4,7.35,1,0.799,1
+s563,Shattered Files,TV Show,Reality TV,Canada,2000,TV-14,5 Seasons,1830,65.7,7.0,7.03,7.01,1,0.599,1
+s1115,Glass Dream: Series,TV Show,TV Thrillers,South Korea,2017,TV-MA,1 Season,4592,63.8,6.6,6.81,6.66,0,0.421,0
+s2612,The Orbit Network,TV Show,TV Comedies,Unknown,2014,TV-MA,1 Season,1080,66.9,7.1,6.7,6.65,1,0.291,0
+s1466,Bright Memory,Movie,Comedies,India,2020,TV-MA,110 min,6507,65.8,6.9,6.49,6.5,0,0.219,0
+s1794,The Melody Project,TV Show,Docuseries,France,2018,TV-14,2 Seasons,14532,72.3,8.2,7.08,6.93,1,0.535,1
+s2157,Midnight Project,TV Show,TV Dramas,India,2013,TV-G,1 Season,29520,89.2,8.2,7.44,7.44,1,0.816,1
+s2453,Echoing Academy,TV Show,Kids' TV,Germany,2014,TV-MA,1 Season,7482,74.5,6.9,7.04,7.07,0,0.53,1
+s1971,Hollow Canvas: Series,TV Show,International TV Shows,United States,2022,TV-MA,1 Season,3833,65.1,6.9,6.59,6.72,0,0.275,0
+s1363,Bright Letter: Series,TV Show,International TV Shows,India,2021,TV-MA,7 Seasons,2421,89.3,8.5,7.85,7.54,1,0.911,1
+s1093,Endless Chronicles,TV Show,Anime Series,Turkey,2019,TV-14,1 Season,4759,66.7,7.3,6.74,6.79,1,0.349,0
+s252,Empire of Coastal Skies,Movie,Comedies,Mexico,2020,TV-MA,121 min,278,55.0,5.6,5.99,5.92,0,0.052,0
+s985,Silent Threshold,Movie,Comedies,Spain,2020,R,88 min,3820,100.0,8.1,7.26,7.03,1,0.646,1
+s967,The Bright Memory,Movie,Comedies,Unknown,2022,TV-MA,101 min,7210,66.9,6.7,6.47,6.5,0,0.196,0
+s2107,Echoing Promise,Movie,Horror Movies,Unknown,2014,R,121 min,2659,60.2,5.8,6.4,6.32,0,0.137,0
+s2584,Shadow of Eternal Skies,Movie,Documentaries,United States,2016,PG-13,71 min,20276,76.7,6.8,6.9,6.88,0,0.404,0
+s691,The Signal Line,TV Show,Science & Nature TV,South Korea,2018,TV-MA,1 Season,1059,90.5,8.0,7.4,7.3,1,0.741,1
+s1734,The Paper Harbor,Movie,Children & Family Movies,Unknown,2019,PG-13,114 min,886,39.5,5.8,5.5,5.9,0,0.015,0
+s668,The Parallel Summit,Movie,Stand-Up Comedy,United States,1992,PG-13,68 min,1845,53.9,5.6,6.01,6.05,0,0.05,0
+s288,The Hollow Harbor,Movie,Horror Movies,United States,2005,TV-MA,80 min,3105,76.0,6.6,6.76,6.78,0,0.319,0
+s2854,Crown of Midnight Skies,Movie,Horror Movies,United States,2021,R,131 min,6766,52.1,4.9,6.14,6.06,0,0.084,0
+s546,The Neon River,Movie,Stand-Up Comedy,United States,2022,TV-MA,73 min,2982,76.6,6.8,6.57,6.66,0,0.195,0
+s2216,Shadow Nightfall,Movie,Music & Musicals,United States,2019,R,72 min,8387,72.7,6.4,6.64,6.63,0,0.301,0
+s161,Legacy of Echoing Skies,Movie,Thrillers,Unknown,2023,TV-14,107 min,5278,88.0,7.0,7.02,7.08,1,0.504,1
+s2885,Silent River,Movie,Sports Movies,United States,2001,TV-14,136 min,2995,63.9,6.9,6.46,6.26,0,0.156,0
+s808,The Fading Bridge,Movie,Stand-Up Comedy,Germany,2024,PG-13,48 min,957,49.3,5.4,5.64,5.86,0,0.023,0
+s59,The Journey Club,TV Show,TV Thrillers,India,2021,TV-MA,1 Season,1817,66.3,6.6,6.67,6.64,0,0.327,0
+s463,Mirror of Dark Skies,Movie,Sports Movies,United States,1985,R,125 min,1942,71.2,6.3,6.64,6.52,0,0.241,0
+s1803,Sacred Truth,Movie,Dramas,Mexico,2015,TV-MA,122 min,2178,74.5,7.3,6.8,6.67,1,0.321,0
+s1350,Secret Canvas: Series,TV Show,Romantic TV Shows,United States,2022,TV-Y7,1 Season,4590,83.2,6.8,7.0,7.29,0,0.544,1
+s1580,Orbit of Glass Skies,Movie,Dramas,India,2017,R,77 min,2248,69.7,6.2,6.62,6.57,0,0.28,0
+s262,Shadow Letter: Series,TV Show,TV Comedies,Italy,2020,TV-MA,1 Season,9933,79.9,7.2,7.12,6.99,1,0.6,1
+s399,Golden Garden,Movie,Dramas,Unknown,2021,TV-14,85 min,1259,66.9,6.8,6.45,6.36,0,0.184,0
+s2797,Last Garden: Series,TV Show,TV Action & Adventure,Japan,2018,TV-PG,1 Season,4048,54.9,6.6,6.42,6.36,0,0.179,0
+s191,Autumn Melody,Movie,Sci-Fi & Fantasy,India,2020,R,151 min,16201,89.3,7.4,7.32,7.13,1,0.643,1
+s765,Paper Archive,Movie,Horror Movies,United States,1986,TV-14,102 min,1218,48.0,5.6,5.94,6.08,0,0.062,0
+s460,Neon Mirror,Movie,Dramas,South Korea,2016,TV-MA,113 min,15657,76.4,7.6,7.06,6.85,1,0.589,1
+s163,Pulse of Lost Skies,Movie,Sci-Fi & Fantasy,India,2018,PG,117 min,4161,64.8,6.7,6.38,6.56,0,0.188,0
+s2472,Season of Urban Skies,Movie,Sci-Fi & Fantasy,United States,2019,PG,107 min,2658,65.6,7.1,6.28,6.5,1,0.135,0
+s504,Autumn Threshold: Series,TV Show,Science & Nature TV,India,2013,TV-14,1 Season,2759,58.5,6.5,6.59,6.54,0,0.258,0
+s1260,Garden of Dark Skies,Movie,Comedies,United States,2024,PG-13,96 min,6145,69.5,5.7,6.39,6.57,0,0.155,0
+s1024,Eternal Signal,Movie,Sci-Fi & Fantasy,India,1983,TV-MA,123 min,14788,65.5,6.8,6.7,6.67,0,0.345,0
+s2329,Chronicle of Crimson Skies,Movie,Crime Movies,India,1983,TV-14,112 min,7550,66.8,7.0,6.66,6.6,1,0.316,0
+s2148,The Endless Code,Movie,Sports Movies,United States,2018,PG-13,151 min,34745,89.2,7.4,7.19,7.13,1,0.525,1
+s2979,The Brave Crown,Movie,Sports Movies,Brazil,2023,TV-PG,108 min,1557,71.3,6.2,6.4,6.48,0,0.162,0
+s1318,Silver Island: Series,TV Show,Crime TV Shows,India,1993,TV-MA,2 Seasons,9153,72.2,6.9,7.07,6.86,0,0.634,1
+s2690,Sacred Network,TV Show,Science & Nature TV,Thailand,2014,TV-MA,2 Seasons,2179,52.3,6.8,6.43,6.3,0,0.185,0
+s2227,Silent Journey,Movie,Thrillers,United States,2020,TV-14,96 min,1522,62.0,5.7,6.21,6.19,0,0.103,0
+s1541,Neon Labyrinth,Movie,Action & Adventure,Italy,2021,R,83 min,9374,83.4,7.6,6.93,7.05,1,0.473,0
+s1810,Hollow Empire,Movie,Action & Adventure,Nigeria,2017,PG-13,117 min,2612,73.2,6.3,6.6,6.6,0,0.209,0
+s367,Shadow of Hidden Skies,Movie,Children & Family Movies,India,2016,R,103 min,2032,62.9,6.5,6.32,6.21,0,0.129,0
+s1862,Lost Island,Movie,Thrillers,Nigeria,2017,TV-14,106 min,3574,74.0,5.7,6.7,6.8,0,0.287,0
+s1254,The Promise Tapes,TV Show,TV Dramas,Unknown,2024,TV-PG,1 Season,19102,84.2,6.8,7.13,7.35,0,0.667,1
+s1378,The Endless Journey,Movie,Sci-Fi & Fantasy,Australia,1988,R,111 min,2026,68.1,6.7,6.56,6.42,0,0.245,0
+s1733,Shadow Island,Movie,Music & Musicals,Unknown,2019,TV-14,87 min,1845,55.4,6.3,6.11,6.02,0,0.085,0
+s708,Spectrum of Urban Skies,Movie,Comedies,Canada,2009,TV-14,103 min,4928,74.7,7.0,6.63,6.75,1,0.33,0
+s1837,The Quiet Echo,Movie,Romantic Movies,Unknown,2022,TV-14,81 min,9754,88.0,7.6,6.99,7.05,1,0.513,1
+s2133,Digital Season,Movie,Thrillers,United States,2017,TV-Y7,94 min,3558,43.4,5.5,5.72,6.1,0,0.042,0
+s2971,Shattered Journey: Series,TV Show,Kids' TV,United Kingdom,2017,TV-MA,3 Seasons,8872,84.0,7.8,7.5,7.69,1,0.792,1
+s2608,Midnight Diaries,TV Show,Docuseries,United States,2020,TV-MA,1 Season,7349,62.7,6.6,6.59,6.54,0,0.287,0
+s2988,The Season Stories,TV Show,International TV Shows,Mexico,2014,TV-MA,1 Season,42779,77.5,7.3,7.22,7.11,1,0.692,1
+s2408,Journey of Last Skies,Movie,Sports Movies,United States,1991,TV-14,112 min,2721,56.2,6.9,6.32,6.1,0,0.113,0
+s2571,Electric Season: Series,TV Show,International TV Shows,United States,2019,TV-14,2 Seasons,4765,60.5,6.7,6.61,6.5,0,0.29,0
+s439,Rising Street,Movie,Comedies,India,2018,PG-13,130 min,27678,80.9,6.8,7.01,6.87,0,0.478,0
+s2665,Silver Shadow,Movie,Crime Movies,United States,2020,TV-MA,100 min,1536,66.7,6.8,6.34,6.5,0,0.139,0
+s2249,Parallel Code: Series,TV Show,International TV Shows,United States,2019,TV-MA,1 Season,31377,75.6,7.5,7.07,7.11,1,0.604,1
+s1276,Last Pulse: Series,TV Show,TV Action & Adventure,United States,2020,TV-14,6 Seasons,606,53.0,6.5,6.64,6.48,0,0.283,0
+s2306,The Shattered Nightfall,Movie,Documentaries,Mexico,2019,TV-MA,59 min,937,73.8,6.3,6.6,6.6,0,0.239,0
+s1066,Shadow of Golden Skies,Movie,Children & Family Movies,Unknown,2019,TV-MA,56 min,1278,62.8,7.0,6.09,6.21,1,0.088,0
+s806,Digital Academy,TV Show,TV Thrillers,Unknown,2008,TV-14,1 Season,5576,62.1,6.6,6.7,6.63,0,0.329,0
+s296,Brave Archive,Movie,Documentaries,Germany,2020,TV-PG,92 min,850,66.1,6.3,6.4,6.42,0,0.151,0
+s747,The Brave Summit,Movie,Stand-Up Comedy,South Korea,2018,TV-MA,92 min,6840,86.2,7.6,7.15,7.21,1,0.524,1
+s424,The Summit Network,TV Show,Kids' TV,Japan,2019,TV-14,1 Season,1143,71.4,6.8,6.88,6.8,0,0.345,0
+s119,Beyond the Forest,Movie,Dramas,United States,2013,PG-13,78 min,1634,54.6,7.5,6.13,6.02,1,0.076,0
+s2633,The Legacy Dispatch,TV Show,Science & Nature TV,Thailand,2015,TV-14,1 Season,3759,77.5,7.0,7.05,7.04,1,0.513,1
+s1843,The Quiet Signal,Movie,Children & Family Movies,India,2017,R,55 min,13041,71.5,7.0,6.53,6.61,1,0.284,0
+s2264,Bridge of Frozen Skies,Movie,Children & Family Movies,United States,2018,TV-14,93 min,1211,67.0,6.5,6.27,6.38,0,0.108,0
+s2822,Wandering Journey: Series,TV Show,Crime TV Shows,India,2012,TV-MA,2 Seasons,6329,73.3,7.4,7.14,6.91,1,0.624,1
+s1554,Bridge of Distant Skies,Movie,Stand-Up Comedy,United States,2010,R,68 min,5217,62.3,6.6,6.32,6.37,0,0.121,0
+s55,Parallel Orbit,Movie,Music & Musicals,South Korea,2018,TV-14,99 min,6080,70.2,7.1,6.7,6.63,1,0.35,0
+s2761,Eternal Letter,Movie,Children & Family Movies,India,2012,TV-MA,51 min,8346,59.1,5.2,6.23,6.3,0,0.148,0
+s2062,Quiet Forest: Series,TV Show,Docuseries,Thailand,2021,TV-14,2 Seasons,3910,89.5,6.8,7.4,7.29,0,0.725,1
+s1215,The Coastal Empire,Movie,Action & Adventure,Australia,2020,G,44 min,4627,75.4,6.6,6.46,6.69,0,0.253,0
+s1295,Autumn Garden: Series,TV Show,Crime TV Shows,Australia,2025,TV-14,1 Season,1019,63.4,7.8,6.47,6.35,1,0.192,0
+s1239,The Velvet Signal,Movie,Dramas,Spain,2015,G,125 min,1299,60.3,6.0,6.26,6.29,0,0.111,0
+s447,The Dark Pulse,Movie,Children & Family Movies,United States,1979,TV-MA,102 min,3954,57.9,6.8,6.3,6.34,0,0.131,0
+s1309,The Parallel Labyrinth,Movie,Stand-Up Comedy,Canada,2020,PG-13,51 min,626,58.7,5.9,5.89,6.17,0,0.044,0
+s782,Canvas of Secret Skies,Movie,Horror Movies,India,2018,TV-14,100 min,13021,70.8,6.7,6.7,6.7,0,0.355,0
+s2974,The Urban Crown,Movie,Action & Adventure,India,2018,TV-14,129 min,3219,62.8,6.1,6.46,6.32,0,0.179,0
+s2424,Island of Wandering Skies,Movie,Music & Musicals,Japan,2004,TV-PG,90 min,5718,73.9,6.8,6.68,6.73,0,0.319,0
+s1124,Hidden Project,TV Show,Crime TV Shows,India,2017,TV-G,1 Season,3163,80.0,7.1,7.01,6.99,1,0.545,1
+s2188,Last Melody,Movie,International Movies,Turkey,2021,TV-MA,62 min,712,54.2,5.8,6.0,5.88,0,0.072,0
+s398,Hidden Garden,Movie,Sci-Fi & Fantasy,United Kingdom,2003,PG-13,84 min,1937,54.7,6.7,6.09,6.05,0,0.08,0
+s2012,Shadow Empire: Series,TV Show,Reality TV,India,2022,TV-14,1 Season,14411,99.7,7.7,7.67,7.35,1,0.866,1
+s963,Crimson Horizon,Movie,Dramas,Mexico,2004,TV-14,73 min,1155,60.2,6.7,6.31,6.28,0,0.156,0
+s321,The Frozen Memory,Movie,Horror Movies,India,2017,PG-13,106 min,4534,51.1,5.1,6.04,6.13,0,0.077,0
+s2295,Hollow Mirror,Movie,Dramas,United Kingdom,2012,TV-MA,109 min,20511,61.3,7.0,6.69,6.43,1,0.32,0
+s2240,The Lost Chronicle,Movie,Sci-Fi & Fantasy,Japan,2020,PG-13,95 min,2640,68.3,7.3,6.5,6.5,1,0.166,0
+s265,The Fading Street,Movie,Action & Adventure,United States,2021,R,102 min,3316,83.7,7.6,6.89,7.06,1,0.392,0
+s2940,Nightfall of Sacred Skies,Movie,Children & Family Movies,United Kingdom,2020,TV-MA,89 min,1447,64.4,6.3,6.23,6.12,0,0.108,0
+s2514,Rising Compass,Movie,Documentaries,Turkey,2019,R,100 min,1436,66.9,6.0,6.59,6.52,0,0.197,0
+s2917,Crimson Empire: Series,TV Show,Romantic TV Shows,India,2010,TV-14,3 Seasons,7475,83.0,7.6,7.44,7.7,1,0.781,1
+s2948,Crown of Forgotten Skies,Movie,Sci-Fi & Fantasy,Mexico,2024,TV-MA,84 min,4240,85.7,6.7,6.88,7.06,0,0.432,0
+s326,Paper Promise: Series,TV Show,Reality TV,United States,2012,TV-MA,2 Seasons,3661,63.1,6.7,6.71,6.61,0,0.337,0
+s1942,Pulse of Crimson Skies,Movie,Dramas,India,2011,TV-14,125 min,316,55.6,6.0,6.22,5.98,0,0.093,0
+s2530,Quiet Promise: Series,TV Show,Science & Nature TV,South Korea,2014,TV-MA,4 Seasons,255,49.5,6.5,6.48,6.55,0,0.217,0
+s2907,The Parallel Bridge,Movie,Music & Musicals,Germany,2015,TV-MA,95 min,1013,66.9,5.1,6.45,6.42,0,0.164,0
+s1545,Wandering Melody,Movie,Action & Adventure,Germany,2024,R,100 min,5422,82.4,6.9,6.86,7.08,0,0.417,0
+s931,Crimson Nightfall,Movie,Stand-Up Comedy,United Kingdom,2025,PG-13,45 min,2642,65.5,6.3,6.19,6.39,0,0.087,0
+s1287,Shattered Bridge,Movie,Thrillers,India,2014,TV-14,75 min,2725,71.3,7.4,6.6,6.57,1,0.276,0
+s2291,The Mirror Chronicles,TV Show,Reality TV,United States,1984,TV-MA,1 Season,4001,71.8,7.5,6.98,6.93,1,0.501,1
+s1670,The Coastal Signal,Movie,International Movies,United States,2012,R,115 min,11097,82.1,7.0,7.11,7.21,1,0.518,1
+s2646,Neon Dispatch,TV Show,TV Thrillers,United States,2018,TV-MA,2 Seasons,5316,59.3,6.7,6.63,6.63,0,0.283,0
+s1776,Eternal Storm: Series,TV Show,International TV Shows,India,2022,TV-14,2 Seasons,11876,77.4,7.3,7.15,7.01,1,0.669,1
+s988,The Shattered Street,Movie,Crime Movies,United States,2015,TV-14,98 min,1445,51.5,5.1,5.95,6.05,0,0.058,0
+s516,The Storm Project,TV Show,Crime TV Shows,United States,2025,TV-PG,1 Season,23645,66.7,6.2,6.64,6.76,0,0.363,0
+s2643,Coastal Threshold,Movie,International Movies,India,2018,TV-14,71 min,3195,77.8,7.4,6.79,6.64,1,0.397,0
+s2691,Memory of Frozen Skies,Movie,Sci-Fi & Fantasy,India,2014,TV-14,128 min,1424,60.3,6.8,6.37,6.29,0,0.143,0
+s2685,Midnight Truth: Series,TV Show,Science & Nature TV,Turkey,2019,TV-14,6 Seasons,1229,86.8,7.8,7.64,7.58,1,0.838,1
+s2043,Shadow Stories,TV Show,Romantic TV Shows,Unknown,2021,TV-Y7,1 Season,1070,62.6,5.0,6.38,6.35,0,0.197,0
+s1128,Broken Network,TV Show,Romantic TV Shows,United States,2019,TV-MA,1 Season,1217,65.3,7.4,6.58,6.73,1,0.23,0
+s415,Silent Island,Movie,Thrillers,Unknown,2021,TV-MA,82 min,3867,82.0,6.6,6.82,7.06,0,0.399,0
+s1352,Broken Island,Movie,Sci-Fi & Fantasy,India,2019,TV-MA,103 min,2299,57.7,6.1,6.23,6.33,0,0.116,0
+s2154,Distant Street,Movie,Sports Movies,Unknown,2020,TV-MA,107 min,9726,66.1,6.4,6.52,6.5,0,0.198,0
+s916,Compass of Forgotten Skies,Movie,Sports Movies,India,2023,TV-MA,102 min,1059,74.6,6.5,6.58,6.58,0,0.226,0
+s1747,Autumn Forest,Movie,International Movies,South Korea,2021,TV-MA,76 min,3712,80.7,6.6,6.97,6.77,0,0.531,1
+s486,Paper Crown,Movie,Children & Family Movies,United States,2023,PG-13,94 min,3105,75.8,6.4,6.42,6.57,0,0.156,0
+s2872,Electric Line,TV Show,Anime Series,South Korea,1989,TV-MA,1 Season,2496,71.4,7.8,7.03,6.93,1,0.584,1
+s2492,Echo of Eternal Skies,Movie,Crime Movies,South Korea,2014,TV-MA,103 min,1100,57.0,7.0,6.28,6.28,1,0.126,0
+s2259,Lost House,TV Show,TV Thrillers,United States,2020,TV-14,8 Seasons,10486,88.0,7.2,7.93,7.58,1,0.931,1
+s2903,Urban Season,Movie,International Movies,Spain,2016,G,133 min,7846,57.4,6.9,6.28,6.38,0,0.129,0
+s939,Golden Stories,TV Show,TV Action & Adventure,India,2002,TV-Y,1 Season,3226,69.5,7.2,6.74,6.86,1,0.419,0
+s2276,Coastal Academy,TV Show,Reality TV,India,2021,TV-MA,1 Season,2656,70.5,6.2,6.79,6.76,0,0.385,0
+s2432,Brave Stories,TV Show,Science & Nature TV,Japan,2016,TV-MA,1 Season,3282,68.0,6.7,6.9,6.76,0,0.373,0
+s1279,The Distant Dream,Movie,Romantic Movies,United States,2012,R,63 min,513,51.5,5.8,5.86,5.94,0,0.049,0
+s887,Voyage of Velvet Skies,Movie,Horror Movies,Mexico,1977,TV-MA,75 min,2400,54.9,4.8,6.16,6.01,0,0.129,0
+s1042,The Lost Mirror,Movie,Documentaries,Unknown,2021,PG-13,62 min,3518,79.0,7.5,6.76,6.74,1,0.318,0
+s1950,Shattered Shadow,Movie,Sci-Fi & Fantasy,Japan,2016,TV-MA,153 min,2176,75.8,7.8,6.95,6.76,1,0.316,0
+s356,Garden of Broken Skies,Movie,International Movies,India,2020,TV-PG,104 min,894,66.0,5.5,6.37,6.4,0,0.167,0
+s1403,The Rising Street,Movie,Crime Movies,United Kingdom,2020,TV-MA,85 min,5281,56.5,7.0,6.19,6.14,1,0.122,0
+s271,The Golden Nightfall,Movie,Crime Movies,India,2009,PG-13,106 min,904,53.2,6.1,6.03,6.0,0,0.058,0
+s837,Coastal Crown: Series,TV Show,Science & Nature TV,United States,2015,TV-MA,2 Seasons,5770,84.5,7.5,7.29,7.33,1,0.699,1
+s927,Horizon of Golden Skies,Movie,Sci-Fi & Fantasy,Brazil,2014,TV-PG,88 min,1680,64.7,6.4,6.27,6.25,0,0.138,0
+s2617,The Midnight Forest,Movie,Children & Family Movies,Unknown,2022,PG-13,116 min,308,52.8,6.5,5.74,5.83,0,0.023,0
+s2509,Wild Bridge: Series,TV Show,Science & Nature TV,India,2013,TV-PG,1 Season,1371,50.7,5.9,6.24,6.28,0,0.137,0
+s2068,The Echoing Storm,Movie,Action & Adventure,Australia,2006,PG,100 min,2088,60.4,5.9,6.19,6.31,0,0.122,0
+s1187,Bridge of Wandering Skies,Movie,Music & Musicals,Nigeria,2015,TV-MA,91 min,1662,53.2,5.7,6.07,6.04,0,0.077,0
+s2065,Nightfall of Glass Skies,Movie,Children & Family Movies,South Korea,2018,TV-MA,101 min,40956,74.7,6.9,6.88,6.87,0,0.466,0
+s1090,The Urban Bridge,Movie,Stand-Up Comedy,Unknown,2021,PG,42 min,5047,79.1,6.7,6.5,6.69,0,0.235,0
+s2357,Journey of Fading Skies,Movie,Stand-Up Comedy,Germany,2019,TV-MA,82 min,797,78.2,7.4,6.63,6.64,1,0.195,0
+s2122,Lost Season: Series,TV Show,Crime TV Shows,Japan,2020,TV-14,1 Season,1874,77.2,7.2,7.02,6.87,1,0.463,0
+s1100,The Hidden River,Movie,International Movies,Turkey,2019,PG-13,110 min,544,63.7,6.1,6.29,6.2,0,0.094,0
+s53,Beyond the Echo,Movie,Comedies,Italy,2022,TV-MA,135 min,2514,69.0,6.7,6.52,6.45,0,0.183,0
+s1553,Sacred Line,TV Show,Romantic TV Shows,United States,2015,TV-14,2 Seasons,1239,44.0,5.7,6.13,6.28,0,0.096,0
+s1397,The Memory Dispatch,TV Show,Science & Nature TV,India,2016,TV-MA,1 Season,10894,85.2,7.1,7.33,7.46,1,0.734,1
+s2748,Harbor of Paper Skies,Movie,Comedies,India,2023,TV-14,88 min,12733,66.0,6.4,6.46,6.49,0,0.24,0
+s1308,Echoing Mirror,Movie,International Movies,United States,2018,TV-MA,84 min,2289,78.5,6.9,6.8,6.75,0,0.343,0
+s1968,Canvas of Coastal Skies,Movie,International Movies,United Kingdom,2012,TV-MA,62 min,2767,72.7,6.6,6.71,6.59,0,0.34,0
+s1698,Urban Line,TV Show,Romantic TV Shows,Nigeria,2016,TV-MA,1 Season,3828,70.5,6.5,6.88,6.9,0,0.415,0
+s2623,Crown of Brave Skies,Movie,Sci-Fi & Fantasy,India,2023,R,98 min,6148,69.2,5.8,6.56,6.48,0,0.263,0
+s457,Labyrinth of Brave Skies,Movie,Horror Movies,Australia,2017,TV-14,95 min,638,62.3,6.0,6.18,6.11,0,0.098,0
+s2745,Code of Hidden Skies,Movie,Children & Family Movies,France,2016,TV-MA,76 min,6464,59.4,5.8,6.2,6.3,0,0.098,0
+s2515,Chronicle of Broken Skies,Movie,Thrillers,United States,2020,PG-13,127 min,19434,81.1,7.2,6.92,6.87,1,0.399,0
+s2707,Crown of Distant Skies,Movie,Dramas,United States,1982,R,89 min,5343,76.6,6.4,6.91,6.73,0,0.474,0
+s1174,The Rising River,Movie,Children & Family Movies,United States,2015,TV-MA,79 min,958,38.2,5.8,5.47,5.9,0,0.018,0
+s1052,Secret House,TV Show,TV Dramas,Japan,2022,TV-Y7,2 Seasons,2558,59.5,7.0,6.53,6.45,1,0.254,0
+s2298,The Dark Signal,Movie,Documentaries,United States,1981,R,83 min,5027,71.7,7.1,6.86,6.69,1,0.418,0
+s1916,The Bright Island,Movie,Horror Movies,United States,1989,PG,49 min,1693,49.7,6.3,5.8,6.05,0,0.059,0
+s831,The Crimson Season,Movie,Action & Adventure,United States,2014,PG-13,120 min,1451,91.9,6.9,7.03,6.99,0,0.417,0
+s779,Rising Empire,Movie,Sports Movies,France,2017,TV-14,94 min,449,66.3,6.2,6.34,6.37,0,0.09,0
+s1317,Sacred Pulse: Series,TV Show,Crime TV Shows,United States,2013,TV-MA,1 Season,675,56.4,5.8,6.38,6.22,0,0.145,0
+s228,Golden Academy,TV Show,TV Action & Adventure,United Kingdom,2012,TV-MA,1 Season,4528,75.9,6.3,7.15,7.06,0,0.568,1
+s248,The Island Network,TV Show,Science & Nature TV,India,2012,TV-14,3 Seasons,23916,88.3,7.3,7.68,7.71,1,0.875,1
+s2477,Island of Bright Skies,Movie,Dramas,Turkey,2012,TV-14,94 min,2117,46.9,6.4,6.08,6.02,0,0.075,0
+s1253,The Endless Empire,Movie,International Movies,Spain,2015,TV-MA,97 min,10444,61.2,6.9,6.43,6.39,0,0.187,0
+s1680,Season of Secret Skies,Movie,Action & Adventure,United States,1997,TV-PG,110 min,51926,84.9,7.5,7.03,7.15,1,0.601,1
+s2219,The Forgotten Memory,Movie,Sci-Fi & Fantasy,Unknown,2018,TV-Y7,104 min,3778,78.7,7.1,6.71,6.8,1,0.338,0
+s1825,Promise of Dark Skies,Movie,Music & Musicals,Australia,2021,TV-14,90 min,1076,55.6,5.6,6.03,5.86,0,0.077,0
+s295,Dream of Glass Skies,Movie,Stand-Up Comedy,Canada,1982,TV-MA,61 min,4328,75.7,7.7,6.67,6.83,1,0.33,0
+s1047,Storm of Dark Skies,Movie,Thrillers,Australia,2021,TV-14,105 min,8152,95.5,6.5,7.25,7.08,0,0.642,1
+s90,Lost Threshold: Series,TV Show,Anime Series,Germany,2018,TV-14,1 Season,840,81.7,7.0,7.04,6.88,1,0.481,0
+s662,Echo of Parallel Skies,Movie,Documentaries,United States,2022,TV-14,95 min,6356,73.5,6.2,6.78,6.62,0,0.318,0
+s1912,Dark Orbit,Movie,Music & Musicals,United States,2019,TV-MA,62 min,350,68.1,6.4,6.26,6.39,0,0.122,0
+s2718,The Nightfall Academy,TV Show,Crime TV Shows,Brazil,2023,TV-14,2 Seasons,2852,94.1,7.3,7.47,7.24,1,0.767,1
+s1159,Forgotten Files,TV Show,Kids' TV,United States,2021,TV-MA,4 Seasons,54718,77.7,6.6,7.42,7.3,0,0.79,1
+s1970,Shadow Files,TV Show,Romantic TV Shows,Brazil,2020,TV-MA,4 Seasons,8057,64.9,6.5,6.99,7.1,0,0.534,1
+s2573,The Hollow Shadow,Movie,International Movies,Nigeria,2017,TV-MA,125 min,2817,72.6,6.6,6.71,6.54,0,0.282,0
+s2158,Street of Paper Skies,Movie,Dramas,United States,2017,TV-MA,120 min,13684,71.4,7.4,6.8,6.65,1,0.36,0
+s495,Season of Neon Skies,Movie,Children & Family Movies,India,2019,TV-MA,100 min,3023,61.5,6.6,6.2,6.18,0,0.114,0
+s2889,Forgotten Mirror,Movie,Stand-Up Comedy,Nigeria,2025,TV-MA,56 min,1536,67.5,6.4,6.25,6.38,0,0.104,0
+s2546,Wild Tapes,TV Show,TV Dramas,India,2021,TV-PG,1 Season,9342,76.3,7.2,6.95,6.97,1,0.544,1
+s1738,The Echoing Season,Movie,Horror Movies,Thailand,2015,TV-MA,134 min,1983,60.3,6.1,6.36,6.31,0,0.126,0
+s2568,Golden Spectrum: Series,TV Show,International TV Shows,United Kingdom,2020,TV-Y,1 Season,1816,71.6,7.0,6.73,6.71,1,0.368,0
+s2649,Broken Spectrum: Series,TV Show,TV Comedies,United States,2021,TV-MA,1 Season,11682,79.0,6.4,7.05,7.03,0,0.554,1
+s1650,Midnight Nightfall: Series,TV Show,TV Dramas,United States,2020,TV-14,1 Season,32222,79.8,7.0,7.14,7.01,1,0.655,1
+s1562,Archive of Paper Skies,Movie,Romantic Movies,Mexico,2014,TV-Y7,70 min,1880,46.1,5.3,5.74,6.02,0,0.047,0
+s605,Coastal Tapes,TV Show,Crime TV Shows,Brazil,2019,TV-Y,1 Season,2471,56.4,6.8,6.31,6.31,0,0.156,0
+s817,Journey of Sacred Skies,Movie,Stand-Up Comedy,United States,2018,PG,51 min,11128,60.8,5.4,6.1,6.3,0,0.102,0
+s2407,Secret Signal: Series,TV Show,TV Comedies,Mexico,2017,TV-14,6 Seasons,8516,71.4,7.5,7.35,7.17,1,0.75,1
+s2877,Summit of Urban Skies,Movie,Children & Family Movies,United States,2015,PG,82 min,3708,65.5,6.7,6.17,6.46,0,0.107,0
+s1514,Code of Shadow Skies,Movie,Horror Movies,France,2020,TV-MA,102 min,3946,65.0,6.2,6.42,6.49,0,0.157,0
+s810,Memory of Endless Skies,Movie,Romantic Movies,United States,2021,PG-13,89 min,333,66.9,6.0,6.14,6.28,0,0.072,0
+s1881,Last Storm: Series,TV Show,TV Comedies,India,2021,TV-MA,4 Seasons,20990,80.6,6.9,7.49,7.3,0,0.82,1
+s868,Digital River: Series,TV Show,TV Comedies,United States,2018,TV-14,4 Seasons,8658,71.8,7.3,7.15,7.17,1,0.63,1
+s1316,The Legacy Tales,TV Show,International TV Shows,Italy,2016,TV-Y,1 Season,4517,64.5,7.1,6.6,6.59,1,0.291,0
+s2230,The Sacred Summit,Movie,Dramas,United States,2018,R,103 min,808,76.3,6.0,6.75,6.65,0,0.278,0
+s2783,Autumn Code,Movie,Music & Musicals,Nigeria,2014,TV-MA,80 min,2114,63.8,6.8,6.36,6.27,0,0.16,0
+s1897,Endless Nightfall,Movie,Horror Movies,Thailand,2025,G,133 min,457,60.0,6.6,6.03,6.12,0,0.059,0
+s2636,Wild Sessions,TV Show,International TV Shows,United States,2023,TV-MA,1 Season,1573,77.9,7.7,6.9,6.9,1,0.415,0
+s1787,Fading Orbit,Movie,Action & Adventure,Spain,2017,PG-13,82 min,1155,77.2,6.9,6.52,6.7,0,0.192,0
+s2171,Crimson Garden: Series,TV Show,International TV Shows,United Kingdom,2016,TV-MA,3 Seasons,3359,54.8,7.1,6.6,6.57,1,0.312,0
+s949,The Mirror Academy,TV Show,Crime TV Shows,Spain,2015,TV-14,1 Season,6274,53.5,6.6,6.4,6.37,0,0.179,0
+s392,Dream of Silver Skies,Movie,Romantic Movies,India,2022,TV-14,61 min,22418,76.3,6.9,6.72,6.75,0,0.426,0
+s2214,Glass Letter,Movie,Music & Musicals,Germany,2019,PG-13,112 min,2401,69.9,6.3,6.51,6.59,0,0.175,0
+s2498,The Crown Academy,TV Show,International TV Shows,United States,2016,TV-14,1 Season,972,85.5,6.6,7.16,7.22,0,0.546,1
+s839,Last Orbit,Movie,Music & Musicals,Unknown,2020,R,67 min,3085,70.9,6.3,6.5,6.48,0,0.241,0
+s402,Memory of Coastal Skies,Movie,Crime Movies,United Kingdom,2022,R,60 min,4478,47.8,5.6,5.87,6.01,0,0.064,0
+s2045,The Velvet Code,Movie,International Movies,Nigeria,2019,TV-14,62 min,4453,69.3,7.1,6.54,6.52,1,0.258,0
+s1902,Distant Files,TV Show,TV Comedies,Mexico,2010,TV-MA,3 Seasons,562,79.0,7.3,7.11,7.12,1,0.549,1
+s150,Melody of Last Skies,Movie,Thrillers,United Kingdom,2021,TV-14,92 min,3037,62.2,6.4,6.34,6.19,0,0.159,0
+s2968,Season of Silver Skies,Movie,Sports Movies,Nigeria,2009,TV-PG,102 min,2390,55.8,5.0,6.05,6.02,0,0.08,0
+s1280,Wild Memory: Series,TV Show,Crime TV Shows,Thailand,2009,TV-MA,1 Season,2241,59.5,7.3,6.61,6.59,1,0.253,0
+s2086,Fading Truth: Series,TV Show,TV Dramas,United States,2016,TV-14,6 Seasons,5627,64.7,6.9,7.11,6.88,0,0.616,1
+s429,Dream of Distant Skies,Movie,Action & Adventure,United Kingdom,2018,TV-14,95 min,2158,78.6,6.2,6.79,6.73,0,0.337,0
+s1743,The Forgotten Promise,Movie,International Movies,Japan,2014,TV-PG,99 min,8859,66.2,6.6,6.65,6.57,0,0.279,0
+s2615,The Wandering Voyage,Movie,Crime Movies,Unknown,2004,TV-MA,105 min,2902,64.7,5.9,6.4,6.27,0,0.169,0
+s950,Echoing Chronicles,TV Show,TV Dramas,France,2018,TV-14,1 Season,1957,43.3,6.4,6.05,6.28,0,0.074,0
+s14,Shattered Island,Movie,International Movies,Nigeria,2017,TV-14,88 min,372,48.0,6.2,5.87,5.94,0,0.043,0
+s1886,Labyrinth of Autumn Skies,Movie,Comedies,United States,2008,TV-14,105 min,5036,43.9,5.4,5.88,6.15,0,0.054,0
+s2776,Nightfall of Electric Skies,Movie,Children & Family Movies,Unknown,2014,TV-14,124 min,4506,50.3,6.6,6.01,6.07,0,0.059,0
+s1183,Crimson Files,TV Show,Crime TV Shows,Spain,2016,TV-MA,4 Seasons,12034,72.9,7.2,7.2,7.23,1,0.665,1
+s96,Legacy of Distant Skies,Movie,Comedies,India,2019,TV-MA,82 min,40218,76.4,6.4,6.85,6.77,0,0.467,0
+s2397,Midnight Promise,Movie,Romantic Movies,United States,2021,TV-14,67 min,348,63.5,5.6,6.07,6.09,0,0.082,0
+s2536,Golden Threshold: Series,TV Show,Reality TV,United States,2006,TV-14,2 Seasons,3700,51.0,5.9,6.35,6.3,0,0.186,0
+s1200,Sacred River,Movie,Music & Musicals,South Korea,2020,TV-MA,108 min,2190,60.4,6.5,6.41,6.35,0,0.181,0
+s1366,The Brave Threshold,Movie,Crime Movies,United States,2008,TV-MA,121 min,280,61.0,6.1,6.19,6.26,0,0.075,0
+s1118,Silent Sessions,TV Show,TV Thrillers,United States,2018,TV-MA,1 Season,5067,58.4,6.3,6.5,6.61,0,0.237,0
+s1211,The Last Threshold,Movie,Romantic Movies,France,2020,TV-14,139 min,2343,81.8,7.5,6.89,6.68,1,0.311,0
+s2549,Last Chronicle,Movie,Sports Movies,United Kingdom,2016,TV-MA,92 min,35459,81.7,6.9,7.09,6.85,0,0.554,1
+s1288,Golden Tapes,TV Show,Reality TV,Unknown,2024,TV-14,1 Season,10590,87.4,7.8,7.27,7.35,1,0.684,1
+s2460,Last Chronicles,TV Show,Docuseries,United States,2021,TV-MA,3 Seasons,11921,87.8,7.5,7.49,7.65,1,0.806,1
+s1282,The Legacy Club,TV Show,International TV Shows,United Kingdom,2019,TV-G,1 Season,3248,76.0,7.0,6.86,6.9,1,0.445,0
+s1057,Urban Empire,Movie,Music & Musicals,India,2023,TV-14,86 min,523,69.9,6.1,6.37,6.37,0,0.166,0
+s2365,The Golden Chronicle,Movie,Horror Movies,United States,2011,TV-14,127 min,4652,58.2,5.5,6.28,6.28,0,0.124,0
+s2300,The Hollow Memory,Movie,Comedies,Japan,2017,TV-MA,116 min,1791,78.9,7.0,6.89,6.76,1,0.311,0
+s1008,The Lost Promise,Movie,Sports Movies,Unknown,2019,PG-13,126 min,5170,69.1,6.0,6.49,6.49,0,0.166,0
+s1531,Neon Harbor,Movie,International Movies,United States,2020,TV-14,100 min,3068,76.8,6.3,6.76,6.67,0,0.32,0
+s845,Neon Horizon,Movie,Sci-Fi & Fantasy,Australia,2019,TV-14,114 min,2625,84.6,7.0,6.95,7.1,1,0.413,0
+s761,The Threshold Dispatch,TV Show,Reality TV,Canada,2020,TV-14,4 Seasons,7426,89.8,5.7,7.56,7.58,0,0.86,1
+s2002,Shadow of Shattered Skies,Movie,Sci-Fi & Fantasy,Canada,2015,TV-14,95 min,591,53.2,5.8,5.95,5.97,0,0.064,0
+s2425,Dark Harbor: Series,TV Show,International TV Shows,United States,2022,TV-14,3 Seasons,2643,88.3,8.2,7.4,7.52,1,0.729,1
+s1574,The Paper Bridge,Movie,Sci-Fi & Fantasy,Mexico,2020,TV-MA,103 min,3539,76.4,6.9,6.73,6.83,0,0.306,0
+s1443,Storm of Digital Skies,Movie,Music & Musicals,Japan,2018,R,123 min,7796,76.7,6.6,6.95,6.74,0,0.395,0
+s1955,Code of Dark Skies,Movie,Music & Musicals,United States,2021,TV-MA,116 min,1583,65.6,6.5,6.36,6.42,0,0.137,0
+s2319,Labyrinth of Digital Skies,Movie,Dramas,Unknown,2020,TV-14,89 min,3419,63.6,5.5,6.45,6.33,0,0.195,0
+s987,Rising Files,TV Show,Reality TV,Nigeria,2019,TV-MA,5 Seasons,3144,84.3,6.9,7.53,7.54,0,0.797,1
+s1952,The Crimson Voyage,Movie,Dramas,United States,2017,TV-MA,130 min,7566,66.5,6.4,6.62,6.51,0,0.254,0
+s162,Golden Journey: Series,TV Show,Kids' TV,Japan,2019,TV-Y7,2 Seasons,575,50.5,6.4,6.21,6.12,0,0.124,0
+s2441,River of Rising Skies,Movie,Action & Adventure,South Korea,1993,PG-13,106 min,9906,80.7,7.7,7.06,6.9,1,0.53,1
+s1241,The Silent Canvas,Movie,Romantic Movies,United Kingdom,2017,R,80 min,8198,79.3,6.8,6.85,6.71,0,0.426,0
+s2256,The Wild Voyage,Movie,Action & Adventure,United Kingdom,2005,R,110 min,8397,78.4,6.3,6.9,6.76,0,0.457,0
+s1631,Brave Nightfall,Movie,Thrillers,Unknown,2022,TV-14,116 min,5841,94.0,7.2,7.2,7.09,1,0.597,1
+s2556,Glass Threshold,Movie,Horror Movies,United States,2017,TV-Y7,111 min,1174,53.8,4.8,5.95,6.05,0,0.066,0
+s1043,The Wandering Street,Movie,Horror Movies,Unknown,2018,PG-13,112 min,5343,63.1,6.2,6.34,6.37,0,0.137,0
+s2714,Hollow Threshold: Series,TV Show,Crime TV Shows,India,2014,TV-G,1 Season,6316,64.3,6.2,6.63,6.6,0,0.342,0
+s2572,Paper Threshold,Movie,International Movies,United States,2019,TV-MA,93 min,6542,67.3,5.3,6.57,6.56,0,0.244,0
+s1182,Canvas of Golden Skies,Movie,Stand-Up Comedy,Italy,2023,TV-14,66 min,2247,71.2,6.8,6.41,6.48,0,0.145,0
+s894,The Distant Echo,Movie,Documentaries,Brazil,2017,R,54 min,656,67.6,5.9,6.49,6.42,0,0.177,0
+s2254,Spectrum of Lost Skies,Movie,Comedies,United Kingdom,2019,TV-MA,98 min,2469,93.3,7.8,7.17,7.03,1,0.562,1
+s2384,The Velvet Street,Movie,Crime Movies,France,2014,TV-14,87 min,2392,65.8,6.4,6.36,6.47,0,0.14,0
+s459,Shattered Street: Series,TV Show,Anime Series,Canada,2017,TV-14,1 Season,2198,73.9,7.6,6.84,6.96,1,0.447,0
+s77,Urban Project,TV Show,Reality TV,Spain,2020,TV-14,1 Season,1560,64.5,5.8,6.51,6.42,0,0.22,0
+s1603,Broken Letter,Movie,Sports Movies,Japan,2016,TV-MA,109 min,3675,65.2,5.9,6.59,6.57,0,0.186,0
+s1546,Echo of Midnight Skies,Movie,Thrillers,Turkey,2011,TV-MA,69 min,2833,69.9,7.4,6.53,6.59,1,0.228,0
+s2411,Horizon of Neon Skies,Movie,Documentaries,United States,2020,TV-14,78 min,1065,60.4,6.8,6.29,6.22,0,0.123,0
+s1535,Midnight River: Series,TV Show,Kids' TV,United Kingdom,2017,TV-PG,6 Seasons,1424,64.3,7.0,6.99,6.78,1,0.561,1
+s1596,The Autumn Empire,Movie,Comedies,France,2022,TV-Y7,94 min,2612,59.9,6.3,6.09,6.19,0,0.088,0
+s2935,The Distant Mirror,Movie,Horror Movies,United States,2019,TV-MA,114 min,10368,74.3,5.5,6.74,6.84,0,0.312,0
+s2456,Fading Melody,Movie,Comedies,United States,2022,TV-MA,107 min,10336,88.5,6.8,7.06,7.1,0,0.53,1
+s1029,The Eternal Spectrum,Movie,Dramas,South Korea,1994,TV-MA,143 min,2604,62.9,6.7,6.73,6.42,0,0.305,0
+s2609,Legacy of Frozen Skies,Movie,Comedies,Germany,2012,TV-MA,62 min,1333,55.4,6.1,6.02,6.04,0,0.077,0
+s1506,Archive of Rising Skies,Movie,Sports Movies,India,1990,G,62 min,6831,84.9,6.2,6.9,7.08,0,0.519,1
+s500,Journey of Shadow Skies,Movie,Thrillers,United States,2018,TV-MA,62 min,654,65.4,6.9,6.22,6.39,0,0.113,0
+s324,Shadow Mirror,Movie,Sports Movies,United States,2012,TV-PG,113 min,514,59.2,6.5,6.09,6.2,0,0.065,0
+s94,The Electric Shadow,Movie,Children & Family Movies,Japan,2016,TV-14,107 min,253,63.9,6.7,6.22,6.05,0,0.071,0
+s863,Wandering Archive: Series,TV Show,TV Dramas,Spain,2018,TV-Y7,1 Season,19323,84.8,6.3,7.14,7.44,0,0.663,1
+s2874,The Horizon Chronicles,TV Show,Crime TV Shows,United States,2018,TV-MA,1 Season,653,65.6,7.1,6.56,6.65,1,0.226,0
+s1023,Eternal Chronicles,TV Show,Kids' TV,United States,2016,TV-PG,5 Seasons,326,63.7,6.9,6.76,6.71,0,0.338,0
+s1364,The Eternal Garden,Movie,Crime Movies,United States,2013,TV-MA,70 min,1424,83.5,6.3,6.81,7.06,0,0.344,0
+s841,The Rising Dream,Movie,Dramas,United States,1986,TV-MA,104 min,690,58.1,6.5,6.24,6.16,0,0.122,0
+s2812,Dream of Silent Skies,Movie,Children & Family Movies,United States,2012,TV-14,92 min,5170,66.4,5.5,6.43,6.48,0,0.17,0
+s1414,Eternal Nightfall: Series,TV Show,TV Comedies,United States,2019,TV-MA,1 Season,8523,75.1,7.3,6.99,7.07,1,0.491,0
+s565,The Autumn Compass,Movie,Action & Adventure,Japan,2021,TV-14,84 min,325,62.4,5.8,6.22,6.09,0,0.088,0
+s2081,Quiet Academy,TV Show,Romantic TV Shows,United States,2016,TV-14,3 Seasons,10778,61.2,7.0,6.84,6.92,1,0.429,0
+s365,The Echo Tales,TV Show,TV Dramas,United States,2016,TV-MA,1 Season,901,60.6,6.6,6.45,6.45,0,0.173,0
+s2716,Bright Memory: Series,TV Show,Docuseries,United States,2015,TV-MA,1 Season,5244,81.5,7.5,7.14,7.07,1,0.575,1
+s441,The Last Crown,Movie,Romantic Movies,India,2019,PG-13,119 min,2136,83.8,6.5,6.88,7.08,0,0.336,0
+s634,Journey of Broken Skies,Movie,Dramas,India,2002,TV-Y7,91 min,1145,43.1,5.5,5.78,5.96,0,0.055,0
+s1394,Glass Network,TV Show,Romantic TV Shows,United States,2016,TV-14,1 Season,4351,79.1,6.2,7.06,7.04,0,0.533,1
+s643,Endless Journey,Movie,Thrillers,Japan,2021,TV-14,103 min,13156,74.0,6.9,6.83,6.77,0,0.36,0
+s1901,Letter of Secret Skies,Movie,Action & Adventure,Brazil,2010,PG-13,102 min,552,48.0,6.1,5.77,5.91,0,0.03,0
+s2465,The Pulse Files,TV Show,Kids' TV,Turkey,2015,TV-MA,1 Season,7471,61.9,6.7,6.65,6.63,0,0.305,0
+s2501,Velvet Mirror: Series,TV Show,Reality TV,United States,2014,TV-PG,3 Seasons,1464,60.3,6.1,6.57,6.78,0,0.259,0
+s82,Silent Code,Movie,International Movies,Spain,2018,TV-MA,91 min,5162,57.8,5.7,6.26,6.36,0,0.133,0
+s2962,The Harbor Files,TV Show,TV Dramas,United States,2021,TV-MA,5 Seasons,9931,72.9,7.3,7.24,7.1,1,0.707,1
+s821,Lost Dispatch,TV Show,Reality TV,United States,2018,TV-MA,1 Season,6470,71.3,6.5,6.86,6.91,0,0.422,0
+s433,Hidden Signal,Movie,Dramas,France,1977,R,92 min,1182,62.5,6.8,6.51,6.28,0,0.19,0
+s1395,The Dream Dispatch,TV Show,Romantic TV Shows,Unknown,2018,TV-MA,1 Season,1875,66.8,7.0,6.68,6.73,1,0.31,0
+s2360,Golden Line,TV Show,TV Thrillers,United States,2021,TV-Y,2 Seasons,2188,75.3,7.7,6.83,6.87,1,0.419,0
+s451,Brave Summit: Series,TV Show,Science & Nature TV,Germany,2011,TV-Y7,5 Seasons,1742,70.5,6.3,7.12,7.07,0,0.615,1
+s1611,Hidden Letter,Movie,Children & Family Movies,United States,2019,TV-MA,86 min,4468,68.6,6.9,6.38,6.48,0,0.151,0
+s1565,Journey of Silver Skies,Movie,Documentaries,United States,2020,PG,88 min,4322,79.7,6.3,6.81,6.74,0,0.378,0
+s722,The Digital Horizon,Movie,Comedies,Japan,2020,R,106 min,272,55.6,5.8,6.11,5.97,0,0.057,0
+s2155,Street of Urban Skies,Movie,Thrillers,Australia,2016,TV-MA,110 min,7522,76.6,7.4,6.84,6.84,1,0.362,0
+s1147,Last Echo,Movie,Action & Adventure,Brazil,2023,TV-MA,84 min,6497,62.6,5.8,6.31,6.28,0,0.161,0
+s1421,The Season Network,TV Show,Docuseries,India,1992,TV-MA,2 Seasons,4324,100.0,8.3,7.8,7.34,1,0.906,1
+s2995,Shadow Shadow: Series,TV Show,Science & Nature TV,India,2023,TV-Y7,1 Season,4317,91.3,7.5,7.27,7.29,1,0.728,1
+s534,Digital Promise: Series,TV Show,Crime TV Shows,Italy,2020,TV-14,4 Seasons,11057,80.4,8.4,7.42,7.37,1,0.765,1
+s2779,Secret Compass: Series,TV Show,Reality TV,Unknown,2017,TV-MA,1 Season,3956,64.8,6.7,6.71,6.81,0,0.314,0
+s1409,The Summit Chronicles,TV Show,Docuseries,United States,2020,TV-MA,1 Season,49195,85.3,7.5,7.34,7.37,1,0.758,1
+s106,Beyond the Summit,Movie,Sci-Fi & Fantasy,United States,2018,TV-Y7,88 min,579,39.6,5.2,5.47,5.94,0,0.021,0
+s2315,Sacred Canvas,Movie,Documentaries,United States,1988,TV-PG,83 min,2944,50.5,5.3,6.11,6.13,0,0.102,0
+s1372,Street of Frozen Skies,Movie,Sports Movies,United States,2019,TV-MA,63 min,5915,92.0,7.0,7.04,7.07,1,0.514,1
+s2890,Paper Bridge: Series,TV Show,Reality TV,India,2016,TV-MA,2 Seasons,5294,85.6,6.6,7.42,7.42,0,0.749,1
+s979,Crimson Island: Series,TV Show,TV Dramas,India,1995,TV-PG,4 Seasons,2035,72.7,6.3,7.06,7.02,0,0.616,1
+s2881,The Wild Crown,Movie,Stand-Up Comedy,United States,2014,TV-Y7,71 min,2772,72.6,6.8,6.42,6.57,0,0.173,0
+s2088,Horizon of Last Skies,Movie,Documentaries,Unknown,2018,TV-14,134 min,1933,65.8,6.2,6.66,6.53,0,0.217,0
+s340,Paper Files,TV Show,International TV Shows,United States,2022,TV-14,4 Seasons,36035,100.0,7.8,7.96,7.62,1,0.936,1
+s962,The Coastal Bridge,Movie,Dramas,Germany,2015,TV-14,62 min,488,58.8,6.1,6.17,6.17,0,0.106,0
+s526,The Sacred Code,Movie,Action & Adventure,India,2024,R,62 min,2258,54.6,4.6,6.01,5.96,0,0.087,0
+s2238,Paper Project,TV Show,Science & Nature TV,Turkey,2014,TV-G,3 Seasons,8774,58.1,7.3,6.67,6.88,1,0.343,0
+s733,The Velvet Letter,Movie,Thrillers,United States,2011,R,120 min,1264,62.4,7.5,6.39,6.29,1,0.13,0
+s1508,Bridge of Coastal Skies,Movie,International Movies,Australia,1999,TV-14,91 min,2980,61.4,6.6,6.44,6.31,0,0.193,0
+s6,The Journey Files,TV Show,TV Comedies,United Kingdom,2014,TV-Y,4 Seasons,6821,74.1,7.3,7.21,7.33,1,0.688,1
+s1622,Neon Tales,TV Show,Anime Series,United States,2015,TV-MA,1 Season,3201,60.6,7.6,6.55,6.56,1,0.25,0
+s443,The Forgotten Compass,Movie,Comedies,India,2020,R,83 min,11610,56.1,6.2,6.24,6.15,0,0.158,0
+s1354,Horizon of Parallel Skies,Movie,Thrillers,United States,2012,TV-Y7,100 min,4360,55.3,5.9,6.07,6.13,0,0.095,0
+s862,Last Mirror,Movie,Thrillers,Japan,2024,R,81 min,1989,53.7,6.3,6.07,5.93,0,0.081,0
+s1410,The Distant Voyage,Movie,Sports Movies,United States,2017,TV-MA,142 min,10875,60.2,5.9,6.47,6.44,0,0.155,0
+s1357,Bridge of Silver Skies,Movie,Comedies,United Kingdom,2019,TV-14,92 min,2732,64.7,6.5,6.41,6.28,0,0.183,0
+s1384,Rising Memory: Series,TV Show,Docuseries,United Kingdom,2021,TV-14,1 Season,3471,82.9,7.5,7.17,7.29,1,0.616,1
+s1529,Horizon of Velvet Skies,Movie,Crime Movies,Australia,2022,TV-MA,90 min,197,60.5,6.3,6.01,6.11,0,0.058,0
+s1325,The Shattered Forest,Movie,Thrillers,France,2019,TV-14,114 min,391,64.9,6.6,6.32,6.4,0,0.09,0
+s1195,The Lost Voyage,Movie,Children & Family Movies,Unknown,2019,TV-MA,82 min,2691,72.1,6.3,6.45,6.52,0,0.174,0
+s852,Bright Archive: Series,TV Show,International TV Shows,United States,2001,TV-14,2 Seasons,12143,90.2,8.7,7.53,7.46,1,0.827,1
+s302,Frozen Sessions,TV Show,International TV Shows,South Korea,2025,TV-MA,6 Seasons,3263,75.9,7.2,7.45,7.25,1,0.809,1
+s1627,Velvet Chronicle,Movie,Stand-Up Comedy,United Kingdom,2018,TV-MA,65 min,2700,70.3,6.9,6.51,6.59,0,0.188,0
+s1736,River of Silver Skies,Movie,Documentaries,United Kingdom,2018,TV-14,79 min,4369,67.7,7.8,6.67,6.49,1,0.281,0
+s1811,Dream of Forgotten Skies,Movie,Dramas,South Korea,2008,TV-14,135 min,2471,63.1,6.3,6.73,6.4,0,0.284,0
+s2036,Wandering Garden,Movie,Thrillers,United States,2016,R,97 min,9803,66.6,5.7,6.53,6.57,0,0.233,0
+s64,Parallel Line,TV Show,TV Comedies,France,2019,TV-14,3 Seasons,1555,73.4,7.7,7.03,7.07,1,0.46,0
+s1533,Labyrinth of Hidden Skies,Movie,Action & Adventure,Unknown,2019,TV-14,59 min,1270,64.2,6.6,6.18,6.16,0,0.122,0
+s719,Shattered Line,TV Show,International TV Shows,Australia,2018,TV-MA,2 Seasons,755,67.2,7.2,6.74,6.65,1,0.313,0
+s1624,Crown of Velvet Skies,Movie,Sports Movies,United States,2013,TV-MA,106 min,1440,54.6,6.3,6.15,6.07,0,0.077,0
+s1246,Distant Promise: Series,TV Show,Docuseries,Australia,2024,TV-MA,1 Season,6484,84.3,7.3,7.17,7.33,1,0.637,1
+s999,Empire of Silver Skies,Movie,Comedies,India,2022,TV-Y7,110 min,12402,66.5,6.5,6.43,6.52,0,0.232,0
+s1993,The Fading River,Movie,Dramas,United States,2015,TV-14,97 min,10315,73.8,7.4,6.82,6.82,1,0.399,0
+s2703,The Brave Legacy,Movie,Horror Movies,India,2017,TV-MA,101 min,2708,71.9,6.2,6.59,6.53,0,0.263,0
+s1500,Street of Forgotten Skies,Movie,Sports Movies,United Kingdom,1979,TV-MA,90 min,4773,89.9,7.4,7.22,7.08,1,0.645,1
+s1509,Quiet Bridge: Series,TV Show,Romantic TV Shows,Unknown,2011,TV-Y7,1 Season,3941,58.5,6.0,6.45,6.59,0,0.25,0
+s2378,Quiet Street: Series,TV Show,Crime TV Shows,Turkey,1986,TV-14,2 Seasons,2164,84.7,7.4,7.36,7.33,1,0.734,1
+s280,Chronicle of Frozen Skies,Movie,Stand-Up Comedy,Mexico,2009,TV-14,52 min,1030,57.1,6.0,6.0,6.11,0,0.06,0
+s278,The Bright Storm,Movie,Crime Movies,Italy,2021,PG-13,121 min,590,64.5,5.8,6.19,6.12,0,0.073,0
+s350,The Silent Empire,Movie,Comedies,India,2018,TV-MA,90 min,5571,73.5,6.4,6.69,6.65,0,0.334,0
+s2016,Threshold of Last Skies,Movie,Music & Musicals,United States,2021,TV-14,79 min,4425,80.5,6.4,6.77,6.69,0,0.348,0
+s2965,Spectrum of Neon Skies,Movie,Sports Movies,India,2018,R,80 min,751,65.7,6.5,6.31,6.28,0,0.132,0
+s1212,Signal of Secret Skies,Movie,Children & Family Movies,India,2019,PG,87 min,6493,69.3,5.4,6.36,6.48,0,0.188,0
+s66,The Velvet Forest,Movie,Stand-Up Comedy,United States,2018,TV-MA,66 min,3108,57.4,5.7,6.11,6.3,0,0.072,0
+s50,Digital Signal: Series,TV Show,International TV Shows,Japan,2024,TV-G,4 Seasons,20339,72.3,6.8,7.18,7.12,0,0.664,1
+s411,The Rising Signal,Movie,Horror Movies,Unknown,2013,R,62 min,990,64.0,6.4,6.33,6.17,0,0.148,0
+s690,Hidden Canvas,Movie,Stand-Up Comedy,Nigeria,2014,R,78 min,862,49.1,5.5,5.86,5.94,0,0.035,0
+s1662,The Shattered Summit,Movie,Horror Movies,South Korea,2020,TV-14,89 min,870,64.1,6.4,6.34,6.14,0,0.164,0
+s2226,The Hollow Storm,Movie,Thrillers,United States,1988,R,97 min,587,86.5,7.9,6.97,7.02,1,0.408,0
+s535,Beyond the Bridge,Movie,Romantic Movies,India,2019,G,100 min,2829,64.7,6.5,6.29,6.31,0,0.15,0
+s2166,Legacy of Lost Skies,Movie,International Movies,Unknown,2024,R,72 min,3995,72.4,7.1,6.6,6.53,1,0.27,0
+s2421,The Frozen Forest,Movie,Sports Movies,United States,2014,TV-MA,91 min,5619,53.4,5.6,6.11,6.14,0,0.088,0
+s2677,Letter of Urban Skies,Movie,Documentaries,United Kingdom,2013,R,85 min,1671,71.9,7.0,6.73,6.5,1,0.307,0
+s2870,Lost Letter,Movie,Documentaries,Unknown,1977,R,72 min,593,52.8,6.4,6.23,6.02,0,0.113,0
+s670,Journey of Shattered Skies,Movie,Stand-Up Comedy,Thailand,2011,TV-14,79 min,387,60.5,6.4,6.09,6.09,0,0.058,0
+s2112,The Digital Voyage,Movie,Children & Family Movies,Japan,2017,TV-MA,58 min,401,65.5,7.3,6.24,6.33,1,0.091,0
+s736,The Parallel Threshold,Movie,Crime Movies,India,2019,R,55 min,5988,47.9,6.3,5.91,6.11,0,0.077,0
+s1525,Wandering Files,TV Show,TV Thrillers,Mexico,2013,TV-MA,1 Season,1812,72.0,6.8,6.89,6.82,0,0.414,0
+s43,Pulse of Neon Skies,Movie,Children & Family Movies,South Korea,2016,PG-13,99 min,4857,63.7,7.0,6.37,6.34,1,0.151,0
+s1659,The Bright Horizon,Movie,Children & Family Movies,South Korea,1978,PG,96 min,8815,82.4,6.8,7.01,7.18,0,0.576,1
+s168,Hollow Sessions,TV Show,TV Action & Adventure,United Kingdom,2017,TV-MA,2 Seasons,1757,70.4,6.8,6.93,6.82,0,0.454,0
+s2858,Echo of Golden Skies,Movie,Horror Movies,Unknown,2021,TV-MA,127 min,898,46.2,6.2,5.85,5.92,0,0.038,0
+s2362,Glass Letter: Series,TV Show,TV Comedies,United States,2025,TV-MA,3 Seasons,18602,82.2,6.9,7.32,7.65,0,0.739,1
+s2345,Velvet Forest,Movie,Action & Adventure,United States,2021,TV-14,81 min,5011,69.5,5.7,6.51,6.62,0,0.232,0
+s1527,The Hollow Labyrinth,Movie,Sports Movies,India,2016,TV-14,82 min,8454,52.7,5.8,6.17,6.11,0,0.116,0
+s491,The Velvet Voyage,Movie,Thrillers,United States,2020,PG-13,73 min,2912,67.1,6.2,6.29,6.47,0,0.135,0
+s2592,The Truth Academy,TV Show,TV Comedies,Italy,2010,TV-MA,2 Seasons,2839,75.3,7.9,7.07,7.04,1,0.545,1
+s642,Endless Dream: Series,TV Show,TV Dramas,South Korea,2020,TV-14,1 Season,2333,80.9,7.5,7.12,6.95,1,0.629,1
+s291,Hidden Chronicles,TV Show,Docuseries,United States,2022,TV-14,1 Season,5046,66.4,6.0,6.67,6.7,0,0.303,0
+s2666,Harbor of Forgotten Skies,Movie,Dramas,Australia,2020,TV-MA,103 min,2405,62.8,5.5,6.42,6.24,0,0.179,0
+s1988,Echoing Line,TV Show,Reality TV,United States,2012,TV-PG,3 Seasons,1179,67.9,5.8,6.77,6.98,0,0.368,0
+s2828,The Quiet River,Movie,Sci-Fi & Fantasy,France,2017,TV-14,136 min,2622,74.1,7.2,6.73,6.76,1,0.234,0
+s2261,The Sacred Chronicle,Movie,Sports Movies,India,2017,PG,125 min,4928,69.6,6.5,6.52,6.57,0,0.227,0
+s556,Endless Orbit,Movie,Documentaries,United States,2022,TV-PG,47 min,5090,58.4,6.2,6.14,6.29,0,0.126,0
+s1059,The Dark Threshold,Movie,Action & Adventure,United States,2011,TV-MA,136 min,22382,98.4,7.6,7.52,7.23,1,0.761,1
+s2721,Broken Diaries,TV Show,Docuseries,Mexico,1987,TV-14,2 Seasons,4018,75.8,8.0,7.15,7.07,1,0.638,1
+s2366,Secret Signal,Movie,Sports Movies,United States,1989,TV-PG,101 min,6549,80.3,6.1,6.76,6.76,0,0.394,0
+s1082,Golden Code,Movie,Sci-Fi & Fantasy,United States,2017,R,138 min,7960,53.5,6.0,6.26,6.15,0,0.115,0
+s1816,Dark Empire: Series,TV Show,TV Comedies,India,2014,TV-MA,3 Seasons,26773,69.7,7.8,7.19,7.23,1,0.698,1
+s536,The Glass Pulse,Movie,Sci-Fi & Fantasy,United States,2002,PG-13,116 min,796,60.4,5.8,6.16,6.15,0,0.076,0
+s1957,The Storm Files,TV Show,TV Dramas,United States,2017,TV-MA,1 Season,3531,69.4,6.0,6.8,6.9,0,0.367,0
+s1297,Electric Legacy,Movie,Music & Musicals,United States,2019,TV-14,118 min,2170,67.6,5.9,6.47,6.4,0,0.171,0
+s1040,The Parallel Mirror,Movie,International Movies,Canada,2017,TV-14,150 min,17575,66.1,6.2,6.71,6.62,0,0.332,0
+s2481,Velvet Crown,Movie,Thrillers,Mexico,2020,PG-13,111 min,694,77.7,6.0,6.54,6.56,0,0.176,0
+s1528,The Rising Pulse,Movie,Crime Movies,Turkey,2018,TV-14,137 min,1202,68.6,5.6,6.47,6.4,0,0.159,0
+s829,Rising Dispatch,TV Show,TV Dramas,Unknown,2021,TV-MA,1 Season,625,80.2,6.3,6.94,6.82,0,0.422,0
+s2670,Bright Chronicle: Series,TV Show,Reality TV,Spain,2021,TV-Y7,5 Seasons,4462,67.3,6.6,6.9,6.97,0,0.531,1
+s1162,Legacy of Dark Skies,Movie,Stand-Up Comedy,United States,2025,TV-MA,67 min,4042,72.0,5.9,6.43,6.55,0,0.156,0
+s1727,The Echo Academy,TV Show,TV Thrillers,France,2023,TV-Y7,1 Season,8351,71.0,7.0,6.72,6.81,1,0.366,0
+s2336,Dark Harbor,Movie,Sci-Fi & Fantasy,Brazil,2004,R,55 min,854,51.5,6.0,5.97,5.97,0,0.066,0
+s2500,Golden Orbit,Movie,Children & Family Movies,Unknown,2021,TV-14,107 min,3975,79.6,6.4,6.67,6.65,0,0.271,0
+s1014,Rising Storm,Movie,Music & Musicals,United States,2019,R,76 min,4419,71.3,6.8,6.57,6.62,0,0.24,0
+s529,The Silver Threshold,Movie,Stand-Up Comedy,United States,1997,TV-MA,62 min,3019,59.3,6.7,6.15,6.24,0,0.097,0
+s2349,Distant Orbit,Movie,Documentaries,United Kingdom,2020,G,64 min,6167,64.7,5.7,6.47,6.39,0,0.226,0
+s753,Frozen Letter,Movie,Stand-Up Comedy,United States,2019,TV-MA,66 min,1455,75.9,6.9,6.5,6.63,0,0.167,0
+s2671,Wandering Harbor: Series,TV Show,TV Comedies,Spain,2014,TV-MA,1 Season,25819,72.1,6.9,7.0,6.95,0,0.525,1
+s996,Broken Labyrinth,Movie,Documentaries,Spain,1990,PG-13,108 min,7585,67.7,6.1,6.62,6.56,0,0.248,0
+s1220,Urban Signal,Movie,Music & Musicals,India,2017,TV-MA,78 min,7228,65.5,7.0,6.52,6.56,1,0.254,0
+s2083,Urban Canvas,Movie,Sci-Fi & Fantasy,Nigeria,2017,TV-MA,87 min,2632,65.1,6.3,6.39,6.5,0,0.161,0
+s287,Hollow Crown,Movie,Children & Family Movies,United States,2019,PG-13,81 min,1126,50.7,6.2,5.74,5.96,0,0.029,0
+s315,Mirror of Echoing Skies,Movie,Crime Movies,United States,2017,TV-14,76 min,3404,60.8,5.5,6.2,6.33,0,0.117,0
+s1995,Season of Parallel Skies,Movie,Thrillers,France,2009,TV-PG,83 min,2248,68.4,5.7,6.46,6.5,0,0.177,0
+s334,Wild Island,Movie,Action & Adventure,United States,2024,TV-MA,74 min,1692,75.7,6.7,6.51,6.63,0,0.214,0
+s183,Quiet Crown,Movie,Horror Movies,Brazil,2021,TV-14,71 min,4042,82.1,6.5,6.76,7.03,0,0.378,0
+s2098,The Spectrum Club,TV Show,Kids' TV,United States,2023,TV-MA,1 Season,4310,77.7,6.9,6.94,6.97,0,0.486,0
+s2151,Wild Legacy,Movie,Comedies,Japan,2019,TV-Y7,104 min,5479,62.7,6.2,6.39,6.37,0,0.177,0
+s688,The Shattered Empire,Movie,Horror Movies,United States,2021,TV-MA,116 min,8801,79.5,7.4,6.84,6.76,1,0.366,0
+s42,River of Frozen Skies,Movie,Sci-Fi & Fantasy,United States,2014,TV-MA,113 min,3874,70.1,6.4,6.58,6.67,0,0.229,0
+s276,Journey of Wandering Skies,Movie,Crime Movies,United States,2007,PG-13,96 min,817,65.9,6.5,6.29,6.43,0,0.103,0
+s676,The Summit Club,TV Show,Crime TV Shows,India,2018,TV-MA,1 Season,2808,72.9,6.1,6.87,6.76,0,0.446,0
+s1857,Digital River,Movie,Dramas,United Kingdom,2023,G,149 min,7576,84.3,7.2,7.08,7.09,1,0.526,1
+s1138,Dark Season,Movie,Music & Musicals,Brazil,2017,TV-MA,109 min,3362,80.6,6.8,6.91,6.83,0,0.393,0
+s750,Nightfall of Hollow Skies,Movie,Thrillers,United Kingdom,2021,TV-MA,106 min,5835,79.4,7.5,6.86,6.76,1,0.409,0
+s909,The Bright Truth,Movie,International Movies,Mexico,2014,TV-MA,121 min,1384,66.9,5.9,6.62,6.51,0,0.207,0
+s438,Summit of Last Skies,Movie,Romantic Movies,India,2014,TV-MA,42 min,5415,57.2,6.3,6.19,6.36,0,0.15,0
+s492,The Season Sessions,TV Show,TV Comedies,India,2022,TV-MA,1 Season,3027,81.4,6.7,7.08,6.92,0,0.577,1
+s1551,Lost Sessions,TV Show,TV Dramas,Turkey,2018,TV-MA,1 Season,2052,59.8,6.5,6.5,6.53,0,0.216,0
+s2190,Labyrinth of Silver Skies,Movie,Thrillers,United Kingdom,2020,PG-13,74 min,2157,70.6,7.0,6.46,6.54,1,0.176,0
+s707,Paper Storm: Series,TV Show,TV Comedies,United States,2016,TV-14,2 Seasons,3144,72.0,7.0,6.92,6.83,1,0.45,0
+s1573,Eternal Orbit,Movie,Music & Musicals,Unknown,2018,TV-14,119 min,28438,76.0,6.9,6.92,6.87,0,0.433,0
+s1634,Melody of Velvet Skies,Movie,Horror Movies,India,2017,TV-14,95 min,1397,76.1,6.1,6.71,6.73,0,0.297,0
+s1673,Labyrinth of Distant Skies,Movie,Sci-Fi & Fantasy,Brazil,2014,TV-MA,72 min,9763,64.7,5.7,6.48,6.36,0,0.222,0
